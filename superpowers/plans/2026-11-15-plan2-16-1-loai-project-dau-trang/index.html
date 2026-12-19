@@ -1,0 +1,3976 @@
+
+<!doctype html>
+<html lang="vi" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Tìm ngách YouTube đáng làm, soi kênh và video đang thắng, rồi làm video cho ý tưởng đã chọn">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../images/tube-radar-favicon-32.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Plan 2 · 16.1 + 16.2 · Loại project + đầu trang — Implementation Plan - Tube Radar</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Figtree:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Figtree";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#plan-2-161-162-loai-project-au-trang-implementation-plan" class="md-skip">
+          Bỏ qua
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Đầu trang">
+    <a href="../../.." title="Tube Radar" class="md-header__button md-logo" aria-label="Tube Radar" data-md-component="logo">
+      
+  <img src="../../../images/tube-radar-logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Tube Radar
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Plan 2 · 16.1 + 16.2 · Loại project + đầu trang — Implementation Plan
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Chế độ tối"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Chế độ tối" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Chế độ sáng"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Chế độ sáng" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Tìm kiếm" placeholder="Tìm kiếm" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Tìm kiếm">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Xoá" aria-label="Xoá" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Tổng quan
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../so-do-can-ai/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Sơ đồ: bước nào cần AI
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../web/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  PLAN
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Thanh điều hướng" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Tube Radar" class="md-nav__button md-logo" aria-label="Tube Radar" data-md-component="logo">
+      
+  <img src="../../../images/tube-radar-logo.png" alt="logo">
+
+    </a>
+    Tube Radar
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tổng quan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../so-do-can-ai/" class="md-nav__link nr-nav--doc">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sơ đồ: bước nào cần AI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../web/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PLAN
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PLAN
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../plan/" class="md-nav__link nr-nav--doc">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bảng tiến độ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../quy-trinh-build/" class="md-nav__link nr-nav--doc">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quy trình build
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../setup/" class="md-nav__link nr-nav--doc">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setup máy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-07-audit-kenh-youtube/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7 · Audit kênh YouTube
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-08-youtube-theo-nuoc/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8 · YouTube theo quốc gia + Kênh trend
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-09-youtube-hoc-tu-tool/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9 · Học từ tool YouTube: ý tưởng, đối thủ, gom số
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-10-keyword-engine/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 · Keyword Intelligence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-10-nghien-cuu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10.1 · Nghiên cứu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-11-san-kenh-nho/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 · Săn kênh nhỏ view nổ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-12-san-sach/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 · Săn sách cầu > cung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-13-bat-dau-build/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 · Nút Bắt đầu build
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-15-theo-doi-ngach/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 · Theo dõi ngách + giai đoạn video
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-16-trang-project/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16 · Trang Project dễ xài
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-17-trend-keyword-so-kenh/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17 · Google Trends, keyword dễ hiểu, so 3 kênh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-18-kenh-doi-thu/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    18 · Kênh đối thủ liên quan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-20-so-sanh-doi-thu/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    20 · So sánh đối thủ app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-21-keyword-dang-tim/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    21 · Keyword đang được tìm + Google Trends
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-24-san-app-cau-cung/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    24 · Săn app cầu > cung + gom nhóm App
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-26-san-app-diem-yeu/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 · Săn app tìm ra điểm yếu đối thủ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-27-review-mining/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    27 · Review Mining: đào review chê ra cơ hội
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-29-youtube-trend-tach-tab/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    29 · 2 tab · lọc nước + kỳ · Tra lại
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-30-audit-app/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    30 · Audit 1 app: chấm ASO app đã có, sửa gì trước
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-31-trending-apps/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    31 · Trending Apps: bảng xếp hạng theo nước, thiết bị, nhóm app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-33-so-doi-thu-theo-loi-che/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    33 · So đối thủ theo lời chê: ai tốt, ai hỏng, chỗ trống
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-34-gom-review-theo-nghia/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    34 · Đào review: gom theo nghĩa + chấm nỗi đau đúng hơn
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-35-xin-tinh-nang/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    35 · Xin tính năng: người dùng muốn có gì, app nào còn thiếu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-36-reddit-tu-lay/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    36 · Reddit tự lấy: bỏ bước Cmd+S, đọc qua kho Arctic Shift
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-39-san-app-theo-app/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    39 · Săn app theo app: ra 1 app đáng bắt chước
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-41-aso-my-app/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    41 · ASO Audit: đọc đủ trang store, bộ luật ASO, ✦ AI soát
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-42-lich-su-chung/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    42 · Lịch sử chung: lưu + mở lại Trending, Săn app, Soi app, ASO Audit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-43-aso-sua-bang-ai/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    43 · ASO Audit: sửa ASO bằng AI, xem bản sửa trên trang
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-45-aso-ai-3-duong/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    45 · ASO Audit: Copy cho Claude Code, Ask AI, tự đổ về trang
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-46-demand-keywords/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    46 · Người ta đang tìm app gì: nước, thời gian, bộ lọc
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-47-bao-cao-build/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    47 · Project thành bàn làm việc: 1 nút ✦ ra Báo cáo build
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-48-projects-redesign/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    48 · Danh sách thẻ + Overview tóm tắt + 8 tab
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-49-aso-audit-app-profile/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    49 · ASO Audit: hồ sơ app, lời người dùng, việc nên sửa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-50-o-go-tu-goi-y/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    50 · Ô gõ keyword tự gợi ý: App Store, Google Play, Google, YouTube
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-51-project-ngu-canh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    51 · Đang làm cho project nào + biến 1 app thành Project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-52-trending-nang-cap/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    52 · Trending Apps: hạng theo ngày, app leo bất thường, ngăn xem nhanh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-53-khoi-ho-so-app/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    53 · Khối hồ sơ app dùng chung cho trang 1 app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-54-soi-app-tien/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    54 · Soi app: tiền mỗi tháng + nên làm theo không
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-55-app-ra-tien/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    55 · App đang ra tiền thật (TrustMRR) cho bài report
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-56-money-apps-tab/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    56 · Tab Money Apps trong Trending Apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-57-project-workspace/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    57 · Menu 5 chặng + Overview ra quyết định + Build Report 9 phần
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-60-chu-de-va-khung-chat-ai/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    60 · Sửa chữ đè + khung chat AI dễ dùng hơn
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-63-cong-release/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    63 · Cổng release: build Win + Mac không để lỗi tới tay user
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-65-long-tail-kenh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    65 · Long-tail + kênh: long-tail có người tìm, kênh đúng chủ đề, nên làm video gì
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-66-vuot-troi-format/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    66 · Video vượt trội + Format: lưới thumbnail × kênh, gom theo dạng tiêu đề
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-68-nhom-video/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    68 · Nhóm Nghiên cứu video: Video vượt trội · Soi 1 video · So video
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-71-research-workspace/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    71 · Research Workspace: kết quả 4 tầng cho cả 10 việc YouTube
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-72-niche-explorer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    72 · Niche Explorer: keyword HOT, 5 kênh đứng top, kênh đang thắng, video nên làm
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-73-ai-agents-youtube/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    73 · AI Agents YouTube: skill + MCP đủ 10 việc + chat ↔ giao diện
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-74-kenh-tu-so-0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    74 · Kênh từ số 0: người xem + sản phẩm → kế hoạch kênh + 3 video đầu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-77-ban-do-the-gioi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    77 · Bản đồ thế giới: niche nào đang nóng ở nước nào
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-78-refactor-ui/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    78 · Refactor UI lớn: kết quả lên đầu, khối gập được, logo kênh, gợi ý trên số
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-79-clone-template/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    79 · Clone template: biến video nổ thành khuôn làm lại
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-81-khuon-do-that/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    81 · Khuôn đo thật: nỗi đau thành thanh, cơ hội video có số
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-82-gon-kieu-studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    82 · Tube Radar gọn kiểu YouTube Studio: bớt chữ, gom lịch sử, ảnh share
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-84-kenh-cua-toi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    84 · Kênh của tôi: Overview + Audit kênh + Kịch bản video
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-85-luat-cua-toi-ngach-nho/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    85 · Luật của tôi: kiểu dò, ngách nhỏ, comment đau, AI xem lại
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-87-lich-su-chung/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    87 · Lịch sử chung: 1 chỗ xem lại mọi việc research
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-88-khuon-ra-video/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    88 · Từ khuôn ra kịch bản ra video: chạy kênh thử
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-89-doc-vi-kenh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    89 · Đọc vị kênh: kênh làm gì, trông kiểu gì, dựng bằng gì, kịch bản mẫu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-90-dashboard-thi-truong/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    90 · Dashboard thị trường: số YouTube theo nước
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-91-doc-vi-ra-video/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    91 · Đọc vị kênh ra video: thể loại · mẫu · dựng bằng gì · làm luôn
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-93-custom-research/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    93 · Custom research: bảng RULE người dùng tự đặt
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-95-clone-nen-lam-gi/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    95 · Clone khuôn ra trang Nên làm gì
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-96-storyboard-xem-truoc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    96 · Storyboard từng cảnh + xem trước khung cảnh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-99-gom-co-hoi-bao-cao/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    99 · Gom cơ hội + Báo cáo: research xong thì biết làm gì
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/102-hoat-hinh-phang/" class="md-nav__link nr-nav--doc">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    102 · Video hoạt hình phẳng + giọng Chatterbox
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-103-kenh-nhanh-bang-chat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    103 · Kênh nhanh bằng chat: chat + nút to, 5 bước tới kế hoạch kênh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-104-gom-4-viec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    104 · Gom 4 việc để bán gói PRO $9 / tháng
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-105-video-studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    105 · Video Studio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-106-lam-video-cuoi-storyboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    106 · Làm video ở cuối storyboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-108-voice-studio/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    108 · Voice Studio: kịch bản → giọng đọc
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-113-trending-theo-ngay/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    113 · Trending theo ngày tự chọn: hồi đó người ta tìm gì
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-114-chu-to-bot-chu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    114 · Chữ to, rõ, bớt chữ khắp app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-115-studio-video-moi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    115 · Studio: làm video từ đầu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-116-giong-kenh/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    116 · Giọng kênh: DNA kênh giữ luôn chất giọng đọc
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-120-don-gian-nut-to/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    120 · Đơn giản cả app: nút to, ít chữ, 1 đường đi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-121-short-hay-dai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    121 · Short hay dài: đọc vị kênh chuyên Short, Short mạnh / yếu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-122-channel-dna-v2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    122 · Channel DNA v2: trang kênh 8 tab, Khởi tạo kênh, DNA 10 phần có version
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-124-short-dai-truoc-khi-san/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    124 · Chọn Video dài / Short trước khi săn
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-125-video-nen-lam-dang-video/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    125 · Video nên làm tiếp: Short hay dài + gợi ý theo kiểu keyword
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-126-khac-mau-khac-kenh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    126 · Studio: Khác mẫu · Khác kênh · Không slop
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-127-goi-dang-short-nhanh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    127 · Gói đăng YouTube + Short nhanh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-128-bang-lam-video/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    128 · Bảng làm video: 1 kênh, mỗi video đi qua 6 chặng
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-131-keyword-video-top/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    131 · Long-tail: mỗi keyword kèm 10 video đang top
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-132-keyword-clone-kenh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    132 · Video top theo keyword → Clone vào Kênh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-139-mo-xe-kenh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    139 · Mổ xẻ kênh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-142-video-cua-toi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    142 · Video của tôi + Chuẩn bị đăng
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-144-kenh-1-nut/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    144 · Trang Kênh: mỗi màn 1 nút chính
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-145-tien-kenh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    145 · Tiền của kênh trong Trend + Săn kênh nhỏ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-146-dien-khuon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    146 · Điền khuôn (không AI)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-147-quan-ly-kenh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    147 · Trang Kênh quản lý kênh YouTube
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-162-tim-ngach-theo-kieu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    162 · Khám phá ngách theo kiểu video mình làm được
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-163-phan-loai-video/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    163 · Phân loại video theo kiểu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-165-toi-uu-kenh-cua-minh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    165 · Tối ưu kênh của mình: số riêng, chấm video, sửa từ app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-167-bo-loc-thuong-hieu/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    167 · Bộ lọc kết quả: ẩn thương hiệu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../web/phase-plan2-169-nhip-truyen/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    169 · Studio: nhịp truyện trong thẻ Soát
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#global-constraints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Global Constraints
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Global Constraints">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#task-1-cot-projectstype-lib-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Task 1: Cột projects.type + lib + API
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task-2-ham-thuan-au-trang-icon-loai-trang-thai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Task 2: Hàm thuần đầu trang + icon loại / trạng thái
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task-3-au-trang-project-moi-162" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Task 3: Đầu trang project mới (16.2)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task-4-danh-sach-projects-tao-co-loai-nut-collect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Task 4: Danh sách Projects + tạo có loại + nút Collect
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#task-5-docs-soat-ca-bo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Task 5: Docs + soát cả bộ
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="plan-2-161-162-loai-project-au-trang-implementation-plan">Plan 2 · 16.1 + 16.2 · Loại project + đầu trang — Implementation Plan<a class="headerlink" href="#plan-2-161-162-loai-project-au-trang-implementation-plan" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>For agentic workers:</strong> REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (<code>- [ ]</code>) syntax for tracking.</p>
+</blockquote>
+<p><strong>Goal:</strong> Mỗi project có 1 loại cố định (App / YouTube / Sách) hiện bằng icon ở mọi chỗ, và đầu trang project nhìn phát biết ngay (loại, trạng thái, ngày sửa, việc tiếp).</p>
+<p><strong>Architecture:</strong> Thêm cột <code>projects.type</code> (migration mới, mặc định <code>app</code>). Loại đi qua <code>createProject</code> → API → client. Phần hiện tách thành hàm thuần có test (<code>lib/project-meta.ts</code>: thời gian tương đối, màu hạn) + component nhỏ (<code>ProjectTypeIcon</code>, <code>StatusBadge</code> có icon, <code>ProjectHeader</code>). Không đổi tab (đó là 16.3).</p>
+<p><strong>Tech Stack:</strong> TypeScript, Drizzle + SQLite (drizzle-kit generate), Hono, React + react-router, Tailwind v4, Vitest.</p>
+<p>Spec: <code>docs/web/phase-plan2-16-trang-project.md</code> mục 16.1 và 16.2.</p>
+<h2 id="global-constraints">Global Constraints<a class="headerlink" href="#global-constraints" title="Permanent link">&para;</a></h2>
+<ul>
+<li>3 loại, đúng chuỗi: <code>app</code> · <code>youtube</code> · <code>book</code>. Project cũ = <code>app</code>. Không có loại khác.</li>
+<li>Nhãn hiện: App · YouTube · Sách (English: App · YouTube · Book).</li>
+<li>Trạng thái giữ nguyên 4 giá trị <code>'đang xem' | 'ứng viên' | 'đang build' | 'loại'</code>, chỉ thêm icon: 👀 đang xem · ⭐ ứng viên · 🔨 đang build · ✕ loại (icon vẽ bằng <code>SectionIcon</code>, không dùng emoji trong UI).</li>
+<li>Ngày sửa hiện tương đối (“vừa xong”, “{n} phút trước”, “{n} giờ trước”, “hôm qua”, “{n} ngày trước”, quá 30 ngày → ngày <code>YYYY-MM-DD</code>), ngày giờ đầy đủ trong <code>title</code>.</li>
+<li>Việc tiếp: hạn là hôm nay → màu cam (amber); quá hạn → màu đỏ (rose); còn lại xám.</li>
+<li>Đầu trang chỉ còn nút <strong>⋯</strong>; Đổi tên · Nhân bản · Lưu trữ / Bỏ lưu trữ · Xoá hẳn (khi đã lưu trữ) nằm trong menu ⋯.</li>
+<li>Gom 1 thứ vào project khác loại → <code>window.confirm</code> hỏi lại, không chặn cứng.</li>
+<li>Mọi chuỗi <code>tr()</code> mới phải có bản English trong <code>web/src/locales/en-text-project.ts</code> (file mới, gộp vào <code>en-text.ts</code>).</li>
+<li>Không hiện số phase / số mục trên UI. Không bịa số.</li>
+<li>Layout đứng từ 960px tới 1920px, không cuộn ngang cả trang; chữ dài <code>truncate</code> + <code>title</code>; con chứa chữ <code>min-w-0</code>, nút / icon / chip <code>shrink-0</code>; mặt thẻ <code>bg-surface</code>, xám dùng <code>zinc-*</code>.</li>
+<li>Code mới có test trong <code>web/tests/</code>. <code>npm run check</code> (gốc repo) xanh; sửa docs thì <code>npm run docs:build</code> xanh.</li>
+<li>Commit trailer: <code>Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</code>.</li>
+</ul>
+<hr />
+<h3 id="task-1-cot-projectstype-lib-api">Task 1: Cột <code>projects.type</code> + lib + API<a class="headerlink" href="#task-1-cot-projectstype-lib-api" title="Permanent link">&para;</a></h3>
+<p><strong>Files:</strong>
+- Modify: <code>web/src/db/schema.ts</code> (bảng <code>projects</code>, ~dòng 276–300)
+- Create: <code>web/drizzle/0028_*.sql</code> + <code>web/drizzle/meta/*</code> (sinh bằng <code>npm run db:generate</code> ở <code>web/</code>)
+- Modify: <code>web/src/lib/projects.ts</code> (<code>ProjectSummary</code>, <code>listProjects</code>, <code>createProject</code>, <code>duplicateProject</code>)
+- Modify: <code>web/src/server/app.ts:923</code> (<code>POST /api/projects</code>)
+- Modify: <code>web/src/lib/projects-client.ts</code> (<code>PROJECT_TYPES</code>, <code>projectsApi.create</code>, <code>searchProjects</code> lọc <code>type</code>)
+- Test: <code>web/tests/project-type.test.ts</code> (mới)</p>
+<p><strong>Interfaces:</strong>
+- Produces: <code>PROJECT_TYPES = ['app', 'youtube', 'book'] as const</code> và <code>type ProjectType</code> export từ <code>@/db/schema</code>; <code>ProjectSummary.type: ProjectType</code>; <code>createProject(db, name, by?, type?: unknown)</code>; <code>projectsApi.create(name: string, type?: ProjectType)</code>; <code>ProjectQuery.type?: ProjectType | ''</code>.</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 1: Viết test đỏ</strong> — <code>web/tests/project-type.test.ts</code>. Dùng cùng cách dựng DB tạm như <code>web/tests/projects-api.test.ts</code> (đọc file đó, chép phần tạo DB / app). Các ca:</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="c1">// 1. createProject không truyền loại → type 'app'</span>
+<span class="nx">expect</span><span class="p">(</span><span class="nx">createProject</span><span class="p">(</span><span class="nx">db</span><span class="p">,</span><span class="w"> </span><span class="s1">'A'</span><span class="p">).</span><span class="kr">type</span><span class="p">).</span><span class="nx">toBe</span><span class="p">(</span><span class="s1">'app'</span><span class="p">);</span>
+<span class="c1">// 2. truyền 'book' → 'book'; truyền 'youtube' → 'youtube'</span>
+<span class="nx">expect</span><span class="p">(</span><span class="nx">createProject</span><span class="p">(</span><span class="nx">db</span><span class="p">,</span><span class="w"> </span><span class="s1">'B'</span><span class="p">,</span><span class="w"> </span><span class="kc">undefined</span><span class="p">,</span><span class="w"> </span><span class="s1">'book'</span><span class="p">).</span><span class="kr">type</span><span class="p">).</span><span class="nx">toBe</span><span class="p">(</span><span class="s1">'book'</span><span class="p">);</span>
+<span class="c1">// 3. loại lạ → ProjectError 400</span>
+<span class="nx">expect</span><span class="p">(()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">createProject</span><span class="p">(</span><span class="nx">db</span><span class="p">,</span><span class="w"> </span><span class="s1">'C'</span><span class="p">,</span><span class="w"> </span><span class="kc">undefined</span><span class="p">,</span><span class="w"> </span><span class="s1">'game'</span><span class="p">)).</span><span class="nx">toThrow</span><span class="p">(</span><span class="nx">ProjectError</span><span class="p">);</span>
+<span class="c1">// 4. duplicateProject giữ loại</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">b</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">createProject</span><span class="p">(</span><span class="nx">db</span><span class="p">,</span><span class="w"> </span><span class="s1">'D'</span><span class="p">,</span><span class="w"> </span><span class="kc">undefined</span><span class="p">,</span><span class="w"> </span><span class="s1">'youtube'</span><span class="p">);</span>
+<span class="nx">expect</span><span class="p">(</span><span class="nx">duplicateProject</span><span class="p">(</span><span class="nx">db</span><span class="p">,</span><span class="w"> </span><span class="nx">b</span><span class="p">.</span><span class="nx">id</span><span class="p">).</span><span class="kr">type</span><span class="p">).</span><span class="nx">toBe</span><span class="p">(</span><span class="s1">'youtube'</span><span class="p">);</span>
+<span class="c1">// 5. getProject(db, id).type có mặt</span>
+<span class="c1">// 6. API: POST /api/projects { name: 'E', type: 'book' } → 200, body.type === 'book'; { type: 'x' } → 400</span>
+<span class="c1">// 7. searchProjects(list, { type: 'book' }) chỉ giữ project loại book; type '' / không có → giữ hết</span>
+</code></pre></div>
+<ul class="task-list">
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 2: Chạy test, thấy đỏ</strong> — <code>cd web &amp;&amp; npx vitest run tests/project-type.test.ts</code>. Mong đợi: FAIL (<code>type</code> undefined / tham số thừa).</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 3: Schema</strong> — trong <code>web/src/db/schema.ts</code>, ngay trên <code>export const projects = sqliteTable(...)</code> thêm:</p>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="cm">/** Plan 2 mục 16.1: loại project — App (niche app store) · YouTube · Sách. Project cũ = app. */</span>
+<span class="k">export</span><span class="w"> </span><span class="kd">const</span><span class="w"> </span><span class="nx">PROJECT_TYPES</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s1">'app'</span><span class="p">,</span><span class="w"> </span><span class="s1">'youtube'</span><span class="p">,</span><span class="w"> </span><span class="s1">'book'</span><span class="p">]</span><span class="w"> </span><span class="kr">as</span><span class="w"> </span><span class="kd">const</span><span class="p">;</span>
+<span class="k">export</span><span class="w"> </span><span class="kr">type</span><span class="w"> </span><span class="nx">ProjectType</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="ow">typeof</span><span class="w"> </span><span class="nx">PROJECT_TYPES</span><span class="p">)[</span><span class="kt">number</span><span class="p">];</span>
+</code></pre></div>
+<p>và trong bảng <code>projects</code>, sau dòng <code>status: ...</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="w">  </span><span class="kr">type</span><span class="o">:</span><span class="w"> </span><span class="nx">text</span><span class="p">(</span><span class="s1">'type'</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kd">enum</span><span class="o">:</span><span class="w"> </span><span class="nx">PROJECT_TYPES</span><span class="w"> </span><span class="p">}).</span><span class="nx">notNull</span><span class="p">().</span><span class="k">default</span><span class="p">(</span><span class="s1">'app'</span><span class="p">),</span>
+</code></pre></div>
+<ul class="task-list">
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 4: Sinh migration</strong> — <code>cd web &amp;&amp; npm run db:generate</code>. Kiểm file <code>drizzle/0028_*.sql</code> chỉ có đúng 1 lệnh <code>ALTER TABLE \</code>projects` ADD `type` text DEFAULT 'app' NOT NULL;`. Nếu drizzle-kit sinh thêm lệnh khác (bảng khác lệch snapshot) → dừng, báo lại, không sửa tay migration của người khác.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 5: lib/projects.ts</strong></p>
+</li>
+<li><code>ProjectSummary</code> thêm <code>type: ProjectType;</code> (import <code>PROJECT_TYPES, type ProjectType</code> từ <code>@/db/schema</code>).</li>
+<li><code>listProjects</code>: thêm <code>type: p.type</code> vào object trả về (đọc hàm, thêm cạnh <code>status</code>).</li>
+<li>Hàm kiểm:</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="kd">function</span><span class="w"> </span><span class="nx">cleanType</span><span class="p">(</span><span class="nx">v</span><span class="o">:</span><span class="w"> </span><span class="kt">unknown</span><span class="p">)</span><span class="o">:</span><span class="w"> </span><span class="nx">ProjectType</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">v</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="kc">undefined</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="nx">v</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="kc">null</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="nx">v</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s1">''</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="s1">'app'</span><span class="p">;</span>
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="ow">typeof</span><span class="w"> </span><span class="nx">v</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s1">'string'</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="p">(</span><span class="nx">PROJECT_TYPES</span><span class="w"> </span><span class="kr">as</span><span class="w"> </span><span class="k">readonly</span><span class="w"> </span><span class="kt">string</span><span class="p">[]).</span><span class="nx">includes</span><span class="p">(</span><span class="nx">v</span><span class="p">))</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="nx">v</span><span class="w"> </span><span class="kr">as</span><span class="w"> </span><span class="nx">ProjectType</span><span class="p">;</span>
+<span class="w">  </span><span class="k">throw</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">ProjectError</span><span class="p">(</span><span class="nx">tr</span><span class="p">(</span><span class="s1">'Loại project phải là app, youtube hoặc book'</span><span class="p">),</span><span class="w"> </span><span class="mf">400</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div>
+<ul class="task-list">
+<li><code>createProject(db: Db, name: unknown, by?: string, type?: unknown)</code>: <code>const ty = cleanType(type);</code> trước insert, thêm <code>type: ty</code> vào <code>values(...)</code>, và <code>log(db, p.id, 'tạo project', { name: p.name, by, type: ty })</code>.</li>
+<li>
+<p><code>duplicateProject</code>: <code>createProject(db, &lt;tên cũ&gt;, undefined, p.type)</code>.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 6: API</strong> — <code>web/src/server/app.ts:923</code> đổi thành:</p>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="w">  </span><span class="nx">api</span><span class="p">.</span><span class="nx">post</span><span class="p">(</span><span class="s1">'/projects'</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="nx">c</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">projectCall</span><span class="p">(</span><span class="nx">c</span><span class="p">,</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="nx">b</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">projectRoom</span><span class="p">();</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="nx">createProject</span><span class="p">(</span><span class="nx">db</span><span class="p">(),</span><span class="w"> </span><span class="nx">b</span><span class="p">.</span><span class="nx">name</span><span class="p">,</span><span class="w"> </span><span class="kc">undefined</span><span class="p">,</span><span class="w"> </span><span class="nx">b</span><span class="p">.</span><span class="kr">type</span><span class="p">);</span><span class="w"> </span><span class="p">}));</span>
+</code></pre></div>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 7: projects-client.ts</strong></li>
+<li><code>export { PROJECT_TYPES } from '@/db/schema'; export type { ProjectType } from '@/db/schema';</code> (nếu import giá trị từ schema làm bundle client kéo cả drizzle → thay bằng hằng chép lại <code>export const PROJECT_TYPES: ProjectType[] = ['app', 'youtube', 'book'];</code> như cách file này đang chép <code>PROJECT_STATUSES</code>).</li>
+<li><code>create: (name: string, type?: ProjectType) =&gt; send&lt;ProjectSummary&gt;('POST', '/api/projects', { name, type }),</code></li>
+<li>
+<p><code>ProjectQuery</code> thêm <code>type?: ProjectType | '';</code> và trong <code>searchProjects</code> thêm <code>.filter((p) =&gt; !f.type || p.type === f.type)</code>.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 8: Chạy test xanh</strong> — <code>npx vitest run tests/project-type.test.ts tests/projects-api.test.ts tests/collect.test.ts tests/portable.test.ts</code>. Mong đợi: PASS hết (portable chép cột tự động theo <code>PRAGMA table_info</code>, phải vẫn xanh).</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 9: English</strong> — tạo <code>web/src/locales/en-text-project.ts</code> theo khuôn <code>en-text-build.ts</code> (<code>export const projectEnText: Record&lt;string, string&gt; = { ... }</code>), thêm <code>'Loại project phải là app, youtube hoặc book': 'Project type must be app, youtube or book'</code>, rồi import + spread <code>...projectEnText</code> trong <code>en-text.ts</code> cạnh <code>...buildEnText</code>.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 10: Commit</strong></p>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code>git<span class="w"> </span>add<span class="w"> </span>web/src/db/schema.ts<span class="w"> </span>web/drizzle<span class="w"> </span>web/src/lib/projects.ts<span class="w"> </span>web/src/server/app.ts<span class="w"> </span>web/src/lib/projects-client.ts<span class="w"> </span>web/src/locales/en-text-project.ts<span class="w"> </span>web/src/locales/en-text.ts<span class="w"> </span>web/tests/project-type.test.ts
+git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"feat(web): add project type app · youtube · book"</span>
+</code></pre></div>
+<hr />
+<h3 id="task-2-ham-thuan-au-trang-icon-loai-trang-thai">Task 2: Hàm thuần đầu trang + icon loại / trạng thái<a class="headerlink" href="#task-2-ham-thuan-au-trang-icon-loai-trang-thai" title="Permanent link">&para;</a></h3>
+<p><strong>Files:</strong>
+- Create: <code>web/src/lib/project-meta.ts</code>
+- Modify: <code>web/src/components/SectionIcon.tsx</code> (thêm icon <code>book</code>, <code>hammer</code>, <code>x</code>)
+- Create: <code>web/src/components/ProjectType.tsx</code>
+- Modify: <code>web/src/components/ProjectStatus.tsx</code> (icon trong <code>StatusBadge</code>)
+- Modify: <code>web/src/locales/en-text-project.ts</code>
+- Test: <code>web/tests/project-meta.test.ts</code> (mới)</p>
+<p><strong>Interfaces:</strong>
+- Consumes: <code>ProjectType</code>, <code>ProjectStatus</code> (Task 1).
+- Produces:
+  - <code>timeAgo(iso: string, now: Date): string</code> — chuỗi đã qua <code>tr()</code>.
+  - <code>dueTone(nextDue: string | null, today: string): 'none' | 'later' | 'today' | 'over'</code> (<code>today</code> dạng <code>YYYY-MM-DD</code>).
+  - <code>TYPE_META: Record&lt;ProjectType, { label: string; icon: SectionIconName; tone: string }&gt;</code>.
+  - <code>&lt;ProjectTypeIcon type size?: 'sm' | 'lg' /&gt;</code> — ô vuông bo góc có icon màu, <code>aria-label</code> = nhãn loại.
+  - <code>&lt;StatusBadge status /&gt;</code> giữ props cũ, thêm icon trước chữ.</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 1: Test đỏ</strong> — <code>web/tests/project-meta.test.ts</code>:</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">describe</span><span class="p">,</span><span class="w"> </span><span class="nx">expect</span><span class="p">,</span><span class="w"> </span><span class="nx">it</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'vitest'</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">dueTone</span><span class="p">,</span><span class="w"> </span><span class="nx">timeAgo</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'@/lib/project-meta'</span><span class="p">;</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">now</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nb">Date</span><span class="p">(</span><span class="s1">'2026-11-15T12:00:00Z'</span><span class="p">);</span>
+<span class="nx">describe</span><span class="p">(</span><span class="s1">'timeAgo'</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">it</span><span class="p">(</span><span class="s1">'dưới 1 phút'</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">expect</span><span class="p">(</span><span class="nx">timeAgo</span><span class="p">(</span><span class="s1">'2026-11-15T11:59:40Z'</span><span class="p">,</span><span class="w"> </span><span class="nx">now</span><span class="p">)).</span><span class="nx">toBe</span><span class="p">(</span><span class="s1">'vừa xong'</span><span class="p">));</span>
+<span class="w">  </span><span class="nx">it</span><span class="p">(</span><span class="s1">'phút'</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">expect</span><span class="p">(</span><span class="nx">timeAgo</span><span class="p">(</span><span class="s1">'2026-11-15T11:35:00Z'</span><span class="p">,</span><span class="w"> </span><span class="nx">now</span><span class="p">)).</span><span class="nx">toBe</span><span class="p">(</span><span class="s1">'25 phút trước'</span><span class="p">));</span>
+<span class="w">  </span><span class="nx">it</span><span class="p">(</span><span class="s1">'giờ'</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">expect</span><span class="p">(</span><span class="nx">timeAgo</span><span class="p">(</span><span class="s1">'2026-11-15T09:00:00Z'</span><span class="p">,</span><span class="w"> </span><span class="nx">now</span><span class="p">)).</span><span class="nx">toBe</span><span class="p">(</span><span class="s1">'3 giờ trước'</span><span class="p">));</span>
+<span class="w">  </span><span class="nx">it</span><span class="p">(</span><span class="s1">'hôm qua (24–48 giờ)'</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">expect</span><span class="p">(</span><span class="nx">timeAgo</span><span class="p">(</span><span class="s1">'2026-11-14T08:00:00Z'</span><span class="p">,</span><span class="w"> </span><span class="nx">now</span><span class="p">)).</span><span class="nx">toBe</span><span class="p">(</span><span class="s1">'hôm qua'</span><span class="p">));</span>
+<span class="w">  </span><span class="nx">it</span><span class="p">(</span><span class="s1">'ngày'</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">expect</span><span class="p">(</span><span class="nx">timeAgo</span><span class="p">(</span><span class="s1">'2026-11-10T12:00:00Z'</span><span class="p">,</span><span class="w"> </span><span class="nx">now</span><span class="p">)).</span><span class="nx">toBe</span><span class="p">(</span><span class="s1">'5 ngày trước'</span><span class="p">));</span>
+<span class="w">  </span><span class="nx">it</span><span class="p">(</span><span class="s1">'quá 30 ngày → ngày'</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">expect</span><span class="p">(</span><span class="nx">timeAgo</span><span class="p">(</span><span class="s1">'2026-09-01T12:00:00Z'</span><span class="p">,</span><span class="w"> </span><span class="nx">now</span><span class="p">)).</span><span class="nx">toBe</span><span class="p">(</span><span class="s1">'2026-09-01'</span><span class="p">));</span>
+<span class="w">  </span><span class="nx">it</span><span class="p">(</span><span class="s1">'tương lai (lệch đồng hồ) → vừa xong'</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">expect</span><span class="p">(</span><span class="nx">timeAgo</span><span class="p">(</span><span class="s1">'2026-11-15T12:05:00Z'</span><span class="p">,</span><span class="w"> </span><span class="nx">now</span><span class="p">)).</span><span class="nx">toBe</span><span class="p">(</span><span class="s1">'vừa xong'</span><span class="p">));</span>
+<span class="p">});</span>
+<span class="nx">describe</span><span class="p">(</span><span class="s1">'dueTone'</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">it</span><span class="p">(</span><span class="s1">'không hạn'</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">expect</span><span class="p">(</span><span class="nx">dueTone</span><span class="p">(</span><span class="kc">null</span><span class="p">,</span><span class="w"> </span><span class="s1">'2026-11-15'</span><span class="p">)).</span><span class="nx">toBe</span><span class="p">(</span><span class="s1">'none'</span><span class="p">));</span>
+<span class="w">  </span><span class="nx">it</span><span class="p">(</span><span class="s1">'còn xa'</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">expect</span><span class="p">(</span><span class="nx">dueTone</span><span class="p">(</span><span class="s1">'2026-11-18'</span><span class="p">,</span><span class="w"> </span><span class="s1">'2026-11-15'</span><span class="p">)).</span><span class="nx">toBe</span><span class="p">(</span><span class="s1">'later'</span><span class="p">));</span>
+<span class="w">  </span><span class="nx">it</span><span class="p">(</span><span class="s1">'hôm nay'</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">expect</span><span class="p">(</span><span class="nx">dueTone</span><span class="p">(</span><span class="s1">'2026-11-15'</span><span class="p">,</span><span class="w"> </span><span class="s1">'2026-11-15'</span><span class="p">)).</span><span class="nx">toBe</span><span class="p">(</span><span class="s1">'today'</span><span class="p">));</span>
+<span class="w">  </span><span class="nx">it</span><span class="p">(</span><span class="s1">'quá hạn'</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">expect</span><span class="p">(</span><span class="nx">dueTone</span><span class="p">(</span><span class="s1">'2026-11-14'</span><span class="p">,</span><span class="w"> </span><span class="s1">'2026-11-15'</span><span class="p">)).</span><span class="nx">toBe</span><span class="p">(</span><span class="s1">'over'</span><span class="p">));</span>
+<span class="p">});</span>
+</code></pre></div>
+<p>Thêm 1 ca English: <code>setActiveLang('en')</code> (xem cách <code>web/tests/build-kit.test.ts</code> đổi ngôn ngữ) → <code>timeAgo('2026-11-15T09:00:00Z', now) === '3 hours ago'</code>, rồi trả về <code>'vi'</code>.</p>
+<ul class="task-list">
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 2: Chạy, thấy đỏ</strong> — <code>npx vitest run tests/project-meta.test.ts</code>.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 3: <code>web/src/lib/project-meta.ts</code></strong></p>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">tr</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'@/lib/i18n'</span><span class="p">;</span>
+
+<span class="cm">/** Plan 2 mục 16.2: ngày sửa project dạng tương đối — “3 giờ trước”; quá 30 ngày thì hiện ngày. */</span>
+<span class="k">export</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">timeAgo</span><span class="p">(</span><span class="nx">iso</span><span class="o">:</span><span class="w"> </span><span class="kt">string</span><span class="p">,</span><span class="w"> </span><span class="nx">now</span><span class="o">:</span><span class="w"> </span><span class="kt">Date</span><span class="p">)</span><span class="o">:</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">ms</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">now</span><span class="p">.</span><span class="nx">getTime</span><span class="p">()</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nb">Date</span><span class="p">(</span><span class="nx">iso</span><span class="p">).</span><span class="nx">getTime</span><span class="p">();</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">min</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Math</span><span class="p">.</span><span class="nx">floor</span><span class="p">(</span><span class="nx">ms</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">60</span><span class="nx">_000</span><span class="p">);</span>
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">min</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">1</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="nx">tr</span><span class="p">(</span><span class="s1">'vừa xong'</span><span class="p">);</span>
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">min</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">60</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="nx">tr</span><span class="p">(</span><span class="s1">'{n} phút trước'</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">n</span><span class="o">:</span><span class="w"> </span><span class="kt">min</span><span class="w"> </span><span class="p">});</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">h</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Math</span><span class="p">.</span><span class="nx">floor</span><span class="p">(</span><span class="nx">min</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">60</span><span class="p">);</span>
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">h</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">24</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="nx">tr</span><span class="p">(</span><span class="s1">'{n} giờ trước'</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">n</span><span class="o">:</span><span class="w"> </span><span class="kt">h</span><span class="w"> </span><span class="p">});</span>
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">h</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">48</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="nx">tr</span><span class="p">(</span><span class="s1">'hôm qua'</span><span class="p">);</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">d</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Math</span><span class="p">.</span><span class="nx">floor</span><span class="p">(</span><span class="nx">h</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">24</span><span class="p">);</span>
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">d</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mf">30</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="nx">tr</span><span class="p">(</span><span class="s1">'{n} ngày trước'</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">n</span><span class="o">:</span><span class="w"> </span><span class="kt">d</span><span class="w"> </span><span class="p">});</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nx">iso</span><span class="p">.</span><span class="nx">slice</span><span class="p">(</span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="mf">10</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="cm">/** Màu ô “việc tiếp”: hạn hôm nay = cam, quá hạn = đỏ. `today` = YYYY-MM-DD theo giờ máy. */</span>
+<span class="k">export</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">dueTone</span><span class="p">(</span><span class="nx">nextDue</span><span class="o">:</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span><span class="w"> </span><span class="nx">today</span><span class="o">:</span><span class="w"> </span><span class="kt">string</span><span class="p">)</span><span class="o">:</span><span class="w"> </span><span class="s1">'none'</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s1">'later'</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s1">'today'</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s1">'over'</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="nx">nextDue</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="s1">'none'</span><span class="p">;</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nx">nextDue</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="nx">today</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s1">'over'</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="nx">nextDue</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="nx">today</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s1">'today'</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s1">'later'</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>(<code>'{n} phút trước'</code> đã có trong <code>ActivityMenu.tsx</code> — kiểm <code>en-text*.ts</code> đã có bản English chưa, có rồi thì không thêm lại.)</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 4: Icon</strong> — <code>web/src/components/SectionIcon.tsx</code>: thêm <code>'book' | 'hammer' | 'x'</code> vào <code>SectionIconName</code> và 3 path kiểu Lucide (viewBox 24, nét <code>currentColor</code>, giống các icon có sẵn):</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="w">  </span><span class="nx">book</span><span class="o">:</span><span class="w"> </span><span class="p">&lt;</span><span class="nt">path</span><span class="w"> </span><span class="na">d</span><span class="o">=</span><span class="s">"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"</span><span class="w"> </span><span class="p">/&gt;,</span>
+<span class="w">  </span><span class="nx">hammer</span><span class="o">:</span><span class="w"> </span><span class="p">&lt;</span><span class="nt">path</span><span class="w"> </span><span class="na">d</span><span class="o">=</span><span class="s">"m15 12-8.4 8.4a2.1 2.1 0 1 1-3-3L12 9M17.6 15 22 10.6M20.9 11.7l-1.3-1.3a2 2 0 0 1-.6-1.4V7.9l-2.3-2.3A5.3 5.3 0 0 0 12.9 4H9.7l.9.8a5.4 5.4 0 0 1 1.9 4.1V10l2 2h1.1c.5 0 1 .2 1.4.6l1.3 1.3"</span><span class="w"> </span><span class="p">/&gt;,</span>
+<span class="w">  </span><span class="nx">x</span><span class="o">:</span><span class="w"> </span><span class="p">&lt;</span><span class="nt">path</span><span class="w"> </span><span class="na">d</span><span class="o">=</span><span class="s">"M18 6 6 18M6 6l12 12"</span><span class="w"> </span><span class="p">/&gt;,</span>
+</code></pre></div>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 5: <code>web/src/components/ProjectType.tsx</code></strong></li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="kr">type</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">ProjectType</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'@/lib/projects-client'</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">lazyTr</span><span class="p">,</span><span class="w"> </span><span class="nx">tr</span><span class="p">,</span><span class="w"> </span><span class="nx">tx</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'@/lib/i18n'</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">SectionIcon</span><span class="p">,</span><span class="w"> </span><span class="kr">type</span><span class="w"> </span><span class="nx">SectionIconName</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'./SectionIcon'</span><span class="p">;</span>
+
+<span class="cm">/** Plan 2 mục 16.1: mỗi loại project 1 icon + 1 màu — dùng ở đầu trang, danh sách Projects, nút + Collect. */</span>
+<span class="k">export</span><span class="w"> </span><span class="kd">const</span><span class="w"> </span><span class="nx">TYPE_META</span><span class="o">:</span><span class="w"> </span><span class="kt">Record</span><span class="p">&lt;</span><span class="nt">ProjectType</span><span class="err">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="na">label</span><span class="err">:</span><span class="w"> </span><span class="na">string</span><span class="err">;</span><span class="w"> </span><span class="na">icon</span><span class="err">:</span><span class="w"> </span><span class="na">SectionIconName</span><span class="err">;</span><span class="w"> </span><span class="na">tone</span><span class="err">:</span><span class="w"> </span><span class="na">string</span><span class="w"> </span><span class="p">}&gt;</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">lazyTr</span><span class="p">({</span>
+<span class="w">  </span><span class="nx">app</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">label</span><span class="o">:</span><span class="w"> </span><span class="s1">'App'</span><span class="p">,</span><span class="w"> </span><span class="nx">icon</span><span class="o">:</span><span class="w"> </span><span class="s1">'phone'</span><span class="p">,</span><span class="w"> </span><span class="nx">tone</span><span class="o">:</span><span class="w"> </span><span class="s1">'bg-blue-50 text-blue-700'</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="nx">youtube</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">label</span><span class="o">:</span><span class="w"> </span><span class="s1">'YouTube'</span><span class="p">,</span><span class="w"> </span><span class="nx">icon</span><span class="o">:</span><span class="w"> </span><span class="s1">'play'</span><span class="p">,</span><span class="w"> </span><span class="nx">tone</span><span class="o">:</span><span class="w"> </span><span class="s1">'bg-rose-50 text-rose-700'</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="nx">book</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">label</span><span class="o">:</span><span class="w"> </span><span class="kt">tx</span><span class="p">(</span><span class="s1">'Sách'</span><span class="p">),</span><span class="w"> </span><span class="nx">icon</span><span class="o">:</span><span class="w"> </span><span class="s1">'book'</span><span class="p">,</span><span class="w"> </span><span class="nx">tone</span><span class="o">:</span><span class="w"> </span><span class="s1">'bg-amber-50 text-amber-800'</span><span class="w"> </span><span class="p">},</span>
+<span class="p">});</span>
+
+<span class="k">export</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">ProjectTypeIcon</span><span class="p">({</span><span class="w"> </span><span class="kr">type</span><span class="p">,</span><span class="w"> </span><span class="nx">size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'sm'</span><span class="w"> </span><span class="p">}</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kr">type</span><span class="o">:</span><span class="w"> </span><span class="nx">ProjectType</span><span class="p">;</span><span class="w"> </span><span class="nx">size</span><span class="o">?:</span><span class="w"> </span><span class="s1">'sm'</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s1">'lg'</span><span class="w"> </span><span class="p">})</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">m</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">TYPE_META</span><span class="p">[</span><span class="kr">type</span><span class="p">]</span><span class="w"> </span><span class="o">??</span><span class="w"> </span><span class="nx">TYPE_META</span><span class="p">.</span><span class="nx">app</span><span class="p">;</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="p">&lt;</span><span class="nt">span</span><span class="w"> </span><span class="na">role</span><span class="o">=</span><span class="s">"img"</span><span class="w"> </span><span class="na">aria-label</span><span class="o">=</span><span class="p">{</span><span class="nx">m</span><span class="p">.</span><span class="nx">label</span><span class="p">}</span><span class="w"> </span><span class="na">title</span><span class="o">=</span><span class="p">{</span><span class="nx">m</span><span class="p">.</span><span class="nx">label</span><span class="p">}</span>
+<span class="w">      </span><span class="na">className</span><span class="o">=</span><span class="p">{</span><span class="sb">`inline-grid shrink-0 place-items-center </span><span class="si">${</span><span class="nx">m</span><span class="p">.</span><span class="nx">tone</span><span class="si">}</span><span class="sb"> </span><span class="si">${</span><span class="nx">size</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s1">'lg'</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s1">'h-10 w-10 rounded-xl'</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s1">'h-6 w-6 rounded-md'</span><span class="si">}</span><span class="sb">`</span><span class="p">}&gt;</span>
+<span class="w">      </span><span class="p">&lt;</span><span class="nt">SectionIcon</span><span class="w"> </span><span class="na">name</span><span class="o">=</span><span class="p">{</span><span class="nx">m</span><span class="p">.</span><span class="nx">icon</span><span class="p">}</span><span class="w"> </span><span class="na">className</span><span class="o">=</span><span class="p">{</span><span class="nx">size</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s1">'lg'</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s1">'h-5 w-5'</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s1">'h-3.5 w-3.5'</span><span class="p">}</span><span class="w"> </span><span class="p">/&gt;</span>
+<span class="w">    </span><span class="p">&lt;/</span><span class="nt">span</span><span class="p">&gt;</span>
+<span class="w">  </span><span class="p">);</span>
+<span class="p">}</span>
+<span class="k">export</span><span class="w"> </span><span class="kd">const</span><span class="w"> </span><span class="nx">typeLabel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="nx">t</span><span class="o">:</span><span class="w"> </span><span class="kt">ProjectType</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="nx">TYPE_META</span><span class="p">[</span><span class="nx">t</span><span class="p">]</span><span class="w"> </span><span class="o">??</span><span class="w"> </span><span class="nx">TYPE_META</span><span class="p">.</span><span class="nx">app</span><span class="p">).</span><span class="nx">label</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="nx">tr</span><span class="p">(</span><span class="s1">'App'</span><span class="p">);</span>
+</code></pre></div>
+<p>(Đọc <code>lazyTr</code> / <code>tx</code> trong <code>@/lib/i18n</code> để dùng đúng như <code>KIND_LABEL</code> trong <code>projects-client.ts</code>. Màu <code>blue-50</code> / <code>rose-50</code> / <code>amber-50</code> đã được <code>theme:dark</code> đổi cho chế độ tối — kiểm trong <code>globals.css</code>; thiếu thì chạy <code>npm run theme:dark</code>.)</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 6: <code>StatusBadge</code> có icon</strong> — <code>web/src/components/ProjectStatus.tsx</code>:</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">ICON</span><span class="o">:</span><span class="w"> </span><span class="kt">Record</span><span class="p">&lt;</span><span class="nt">ProjectStatus</span><span class="err">,</span><span class="w"> </span><span class="na">SectionIconName</span><span class="p">&gt;</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="s1">'đang xem'</span><span class="o">:</span><span class="w"> </span><span class="s1">'eye'</span><span class="p">,</span><span class="w"> </span><span class="s1">'ứng viên'</span><span class="o">:</span><span class="w"> </span><span class="s1">'star'</span><span class="p">,</span><span class="w"> </span><span class="s1">'đang build'</span><span class="o">:</span><span class="w"> </span><span class="s1">'hammer'</span><span class="p">,</span><span class="w"> </span><span class="nx">loại</span><span class="o">:</span><span class="w"> </span><span class="s1">'x'</span><span class="w"> </span><span class="p">};</span>
+
+<span class="k">export</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">StatusBadge</span><span class="p">({</span><span class="w"> </span><span class="nx">status</span><span class="w"> </span><span class="p">}</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">status</span><span class="o">:</span><span class="w"> </span><span class="kt">ProjectStatus</span><span class="w"> </span><span class="p">})</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="p">&lt;</span><span class="nt">span</span><span class="w"> </span><span class="na">className</span><span class="o">=</span><span class="p">{</span><span class="sb">`inline-flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-medium </span><span class="si">${</span><span class="nx">TONE</span><span class="p">[</span><span class="nx">status</span><span class="p">]</span><span class="si">}</span><span class="sb">`</span><span class="p">}&gt;</span>
+<span class="w">      </span><span class="p">&lt;</span><span class="nt">SectionIcon</span><span class="w"> </span><span class="na">name</span><span class="o">=</span><span class="p">{</span><span class="nx">ICON</span><span class="p">[</span><span class="nx">status</span><span class="p">]}</span><span class="w"> </span><span class="na">className</span><span class="o">=</span><span class="s">"h-3.5 w-3.5"</span><span class="w"> </span><span class="p">/&gt;{</span><span class="nx">tr</span><span class="p">(</span><span class="nx">status</span><span class="p">)}</span>
+<span class="w">    </span><span class="p">&lt;/</span><span class="nt">span</span><span class="p">&gt;</span>
+<span class="w">  </span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div>
+<ul class="task-list">
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 7: English</strong> — thêm vào <code>en-text-project.ts</code> mọi khoá mới chưa có: <code>'vừa xong': 'just now'</code>, <code>'{n} giờ trước': '{n} hours ago'</code>, <code>'hôm qua': 'yesterday'</code>, <code>'{n} ngày trước': '{n} days ago'</code>, <code>'Sách': 'Book'</code> (và <code>'{n} phút trước': '{n} min ago'</code> nếu chưa có ở file khác). Chạy test i18n có sẵn (tìm <code>tests/*i18n*</code>) để chắc không thiếu khoá.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 8: Chạy test xanh</strong> — <code>npx vitest run tests/project-meta.test.ts</code> + test i18n. PASS.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 9: Commit</strong></p>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code>git<span class="w"> </span>add<span class="w"> </span>web/src/lib/project-meta.ts<span class="w"> </span>web/src/components/SectionIcon.tsx<span class="w"> </span>web/src/components/ProjectType.tsx<span class="w"> </span>web/src/components/ProjectStatus.tsx<span class="w"> </span>web/src/locales/en-text-project.ts<span class="w"> </span>web/tests/project-meta.test.ts
+git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"feat(web): project type icon, status icons, relative time helpers"</span>
+</code></pre></div>
+<hr />
+<h3 id="task-3-au-trang-project-moi-162">Task 3: Đầu trang project mới (16.2)<a class="headerlink" href="#task-3-au-trang-project-moi-162" title="Permanent link">&para;</a></h3>
+<p><strong>Files:</strong>
+- Create: <code>web/src/components/ProjectHeader.tsx</code>
+- Modify: <code>web/src/client/ProjectPage.tsx</code> (khối <code>&lt;header className="page-heading ..."&gt;</code>, ~dòng 124–146)
+- Modify: <code>web/src/locales/en-text-project.ts</code>
+- Test: <code>web/tests/project-header.test.tsx</code> (mới; xem <code>web/tests/ui-shell.test.ts</code> để biết cách render React trong test của repo)</p>
+<p><strong>Interfaces:</strong>
+- Consumes: <code>ProjectTypeIcon</code>, <code>StatusBadge</code>, <code>timeAgo</code>, <code>dueTone</code> (Task 2); <code>view.type</code> (Task 1).
+- Produces: <code>&lt;ProjectHeader view={view} itemCount busy nameEditor onRename onDuplicate onArchive onRemove /&gt;</code> — <code>nameEditor</code> là phần tử tên (h1 bấm đúp / ô sửa) ProjectPage truyền vào, để giữ nguyên logic đổi tên có sẵn.</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 1: Test đỏ</strong> — render <code>ProjectHeader</code> với <code>view</code> giả <code>{ name: 'draw for kids · US', type: 'app', status: 'đang build', updatedAt: &lt;3 giờ trước&gt;, nextStep: 'viết Spec', nextDue: &lt;hôm nay&gt;, archivedAt: null, tags: [] }</code>:</li>
+<li>có <code>role="img"</code> tên “App”;</li>
+<li>có chữ “đang build”;</li>
+<li>có chữ “3 giờ trước” và phần tử đó có <code>title</code> chứa ngày giờ đầy đủ;</li>
+<li>dòng việc tiếp chứa “viết Spec” và có class <code>text-amber-700</code>; đổi <code>nextDue</code> thành hôm qua → <code>text-rose-700</code>;</li>
+<li>KHÔNG có nút “Đổi tên” hiện sẵn; bấm nút <code>aria-label="Thêm thao tác"</code> (⋯) → hiện “Đổi tên”, “Nhân bản”, “Lưu trữ”; bấm “Nhân bản” gọi <code>onDuplicate</code>;</li>
+<li>
+<p><code>archivedAt</code> có giá trị → menu có “Bỏ lưu trữ” và “Xoá hẳn”.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 2: Chạy, thấy đỏ.</strong></p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 3: <code>ProjectHeader.tsx</code></strong> — bố cục 1 hàng <code>flex items-center gap-3 min-w-0</code>:</p>
+</li>
+<li><code>&lt;ProjectTypeIcon type={view.type} size="lg" /&gt;</code></li>
+<li>Khối <code>min-w-0 flex-1</code>: dòng 1 = <code>nameEditor</code> (h1 phải có <code>truncate</code> + <code>title={view.name}</code>); dòng 2 = hàng chip <code>flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-zinc-500</code>:<ul>
+<li><code>&lt;StatusBadge status={view.status} /&gt;</code></li>
+<li>đã lưu trữ → chip xám <code>tr('đã lưu trữ')</code> như cũ</li>
+<li><code>&lt;span title={view.updatedAt.slice(0, 16).replace('T', ' ')}&gt;&lt;SectionIcon name="clock" /&gt; {tr('sửa {t}', { t: timeAgo(view.updatedAt, new Date()) })}&lt;/span&gt;</code></li>
+<li><code>&lt;span&gt;{itemCount} item&lt;/span&gt;</code> (giữ đếm item, chữ nhỏ)</li>
+<li>có <code>nextStep</code> → <code>&lt;span className={tone}&gt;&lt;SectionIcon name="calendar" /&gt; {nextDue ? tr('hẹn {d}: {s}', { d: ddmm(nextDue), s: nextStep }) : nextStep}&lt;/span&gt;</code> với <code>tone</code> = <code>today</code> → <code>font-medium text-amber-700</code>, <code>over</code> → <code>font-medium text-rose-700</code>, còn lại <code>text-zinc-600</code>; <code>ddmm('2026-11-18') === '18/11'</code>; phần chữ việc tiếp <code>truncate max-w-[28rem]</code> + <code>title</code>.</li>
+</ul>
+</li>
+<li>Nút ⋯ <code>shrink-0</code> (<code>aria-label={tr('Thêm thao tác')}</code>, <code>aria-expanded</code>), mở menu nổi bên phải (<code>absolute right-0 top-full z-20 bg-surface border border-zinc-200 rounded-xl shadow-lg</code>), đóng khi bấm ngoài / Esc. Mục: Đổi tên · Nhân bản · Lưu trữ (hoặc Bỏ lưu trữ) · Xoá hẳn (chỉ khi đã lưu trữ, chữ <code>text-rose-700</code>). Tất cả <code>disabled={busy}</code>.</li>
+<li>Dưới hàng chính giữ dòng thẻ <code>#tag</code> như cũ.</li>
+<li>
+<p><code>today</code> cho <code>dueTone</code> lấy theo giờ máy: <code>new Date().toLocaleDateString('en-CA')</code>.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 4: Gắn vào <code>ProjectPage.tsx</code></strong> — thay khối <code>&lt;header className="page-heading space-y-2"&gt;…&lt;/header&gt;</code> bằng: link <code>← Projects</code> giữ nguyên ở trên, rồi <code>&lt;ProjectHeader …/&gt;</code> truyền <code>nameEditor</code> = đúng JSX h1 / input hiện có (h1 thêm <code>truncate</code> và <code>title</code>), <code>onRename={rename}</code>, <code>onDuplicate={() =&gt; void duplicate()}</code>, <code>onArchive={() =&gt; void save({ archived: !view.archivedAt })}</code>, <code>onRemove={() =&gt; void remove()}</code>. Bỏ dòng “Bước tiếp: …” cũ dưới header (đã lên chip). Xoá biến <code>overdue</code> nếu không còn dùng.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 5: English</strong> — <code>'sửa {t}': 'edited {t}'</code>, <code>'hẹn {d}: {s}': 'due {d}: {s}'</code>, <code>'Thêm thao tác': 'More actions'</code> (các khoá Đổi tên / Nhân bản / Lưu trữ / Bỏ lưu trữ / Xoá hẳn đã có English — kiểm).</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 6: Test xanh</strong> — <code>npx vitest run tests/project-header.test.tsx</code> + test i18n. PASS.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 7: Commit</strong></p>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code>git<span class="w"> </span>add<span class="w"> </span>web/src/components/ProjectHeader.tsx<span class="w"> </span>web/src/client/ProjectPage.tsx<span class="w"> </span>web/src/locales/en-text-project.ts<span class="w"> </span>web/tests/project-header.test.tsx
+git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"feat(web): project header with type, status icon, relative time, due tone, more menu"</span>
+</code></pre></div>
+<hr />
+<h3 id="task-4-danh-sach-projects-tao-co-loai-nut-collect">Task 4: Danh sách Projects + tạo có loại + nút Collect<a class="headerlink" href="#task-4-danh-sach-projects-tao-co-loai-nut-collect" title="Permanent link">&para;</a></h3>
+<p><strong>Files:</strong>
+- Modify: <code>web/src/client/ProjectsPage.tsx</code> (form tạo ~dòng 87, chip lọc ~dòng 114, bảng ~dòng 139–165)
+- Modify: <code>web/src/components/CollectButton.tsx</code>
+- Modify: <code>web/src/client/BooksResearch.tsx:741</code>
+- Modify: <code>web/src/locales/en-text-project.ts</code>
+- Test: <code>web/tests/project-type.test.ts</code> (thêm ca) + <code>web/tests/collect.test.ts</code> nếu cần</p>
+<p><strong>Interfaces:</strong>
+- Consumes: <code>projectsApi.create(name, type)</code>, <code>ProjectQuery.type</code>, <code>ProjectTypeIcon</code>, <code>TYPE_META</code>, <code>timeAgo</code> (Task 1–2).
+- Produces: <code>CollectButton</code> prop mới <code>projectType?: ProjectType</code> (mặc định <code>'app'</code>); hàm thuần <code>typeMismatch(project: { type: ProjectType }, want: ProjectType): boolean</code> export từ <code>CollectButton.tsx</code> hoặc <code>lib/project-meta.ts</code> (ưu tiên <code>lib/project-meta.ts</code> để test không cần render).</p>
+<ul class="task-list">
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 1: Test đỏ</strong> — trong <code>project-type.test.ts</code>: <code>typeMismatch({ type: 'app' }, 'book') === true</code>, <code>typeMismatch({ type: 'book' }, 'book') === false</code>.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 2: Chạy, thấy đỏ.</strong></p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 3: <code>typeMismatch</code></strong> trong <code>lib/project-meta.ts</code>:</p>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="kr">type</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">ProjectType</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'@/db/schema'</span><span class="p">;</span>
+<span class="k">export</span><span class="w"> </span><span class="kd">const</span><span class="w"> </span><span class="nx">typeMismatch</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="nx">p</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kr">type</span><span class="nx">?</span><span class="o">:</span><span class="w"> </span><span class="kt">ProjectType</span><span class="w"> </span><span class="p">},</span><span class="w"> </span><span class="nx">want</span><span class="o">:</span><span class="w"> </span><span class="kt">ProjectType</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="nx">p</span><span class="p">.</span><span class="kr">type</span><span class="w"> </span><span class="o">??</span><span class="w"> </span><span class="s1">'app'</span><span class="p">)</span><span class="w"> </span><span class="o">!==</span><span class="w"> </span><span class="nx">want</span><span class="p">;</span>
+</code></pre></div>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 4: ProjectsPage</strong></li>
+<li>Form tạo: trước ô tên thêm nhóm 3 nút chọn loại (<code>role="radiogroup"</code>, mỗi nút <code>ProjectTypeIcon</code> + nhãn, <code>aria-pressed</code>), state <code>newType</code> mặc định <code>'app'</code>; submit gọi <code>projectsApi.create(name, newType)</code>.</li>
+<li>Chip lọc: thêm 1 hàng chip loại (Tất cả · App · YouTube · Sách, mỗi chip có icon + số đếm) đặt trong searchParams <code>type</code> giống cách <code>status</code> đang làm, truyền <code>type</code> vào <code>searchProjects</code>.</li>
+<li>
+<p>Bảng: cột tên thêm <code>&lt;ProjectTypeIcon type={p.type} /&gt;</code> trước tên (ô <code>flex items-center gap-2 min-w-0</code>, tên <code>truncate</code>); cột cập nhật đổi thành <code>timeAgo(p.updatedAt, now)</code> với <code>title</code> ngày giờ đầy đủ.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 5: CollectButton</strong></p>
+</li>
+<li>Prop <code>projectType?: ProjectType</code> (mặc định <code>'app'</code>).</li>
+<li>Danh sách project trong popup: mỗi dòng thêm <code>&lt;ProjectTypeIcon type={p.type} /&gt;</code> trước tên.</li>
+<li><code>addTo(p)</code>: nếu <code>typeMismatch(p, projectType)</code> → <code>if (!window.confirm(tr('“{name}” là project {a}, thứ này thuộc {b}. Vẫn thêm?', { name: p.name, a: TYPE_META[p.type].label, b: TYPE_META[projectType].label }))) return;</code></li>
+<li><code>createAndAdd</code>: <code>projectsApi.create(name, projectType)</code>.</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 6: BooksResearch</strong> — <code>web/src/client/BooksResearch.tsx:741</code>: <code>&lt;CollectButton target={{ term: v.keyword, country }} projectType="book" /&gt;</code>. (Tìm thêm <code>CollectButton</code> ở <code>BookHunt.tsx</code> / trang YouTube; có thì truyền <code>book</code> / <code>youtube</code> tương ứng.)</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 7: English</strong> — <code>'“{name}” là project {a}, thứ này thuộc {b}. Vẫn thêm?': '“{name}” is a {a} project and this belongs to {b}. Add anyway?'</code>, <code>'Loại project': 'Project type'</code>, nhãn chip “Tất cả” đã có.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 8: Test xanh</strong> — <code>npx vitest run tests/project-type.test.ts tests/collect.test.ts</code> + test i18n. PASS.</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 9: Commit</strong></p>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code>git<span class="w"> </span>add<span class="w"> </span>web/src/client/ProjectsPage.tsx<span class="w"> </span>web/src/components/CollectButton.tsx<span class="w"> </span>web/src/client/BooksResearch.tsx<span class="w"> </span>web/src/lib/project-meta.ts<span class="w"> </span>web/src/locales/en-text-project.ts<span class="w"> </span>web/tests/project-type.test.ts
+git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"feat(web): project type in projects list, create form and collect button"</span>
+</code></pre></div>
+<hr />
+<h3 id="task-5-docs-soat-ca-bo">Task 5: Docs + soát cả bộ<a class="headerlink" href="#task-5-docs-soat-ca-bo" title="Permanent link">&para;</a></h3>
+<p><strong>Files:</strong>
+- Modify: <code>docs/web/phase-plan2-16-trang-project.md</code> (chip 16.1 + 16.2 đã code, ghi lại điều khác spec nếu có)
+- Modify: <code>docs/web/index.md</code> (chip mục 16)
+- Modify: <code>CHANGELOG.md</code> dưới <code>[Unreleased]</code>: <code>- Web: project có loại App / YouTube / Sách, đầu trang project có icon, ngày sửa tương đối, hạn việc tiếp đổi màu (Plan 2 mục 16.1–16.2).</code></p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 1:</strong> Cập nhật 3 file trên.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 2:</strong> <code>npm run check</code> ở gốc repo → xanh. <code>npm run docs:build</code> → xanh.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Step 3: Commit</strong></li>
+</ul>
+<div class="highlight"><pre><span></span><code>git<span class="w"> </span>add<span class="w"> </span>docs/web/phase-plan2-16-trang-project.md<span class="w"> </span>docs/web/index.md<span class="w"> </span>CHANGELOG.md
+git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"docs(web): mark project type and header as coded"</span>
+</code></pre></div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Trở lại mục lục
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.instant", "navigation.tracking", "navigation.sections", "navigation.top", "navigation.indexes", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0110\u00e3 sao ch\u00e9p", "clipboard.copy": "Sao ch\u00e9p v\u00e0o b\u1ed9 nh\u1edb t\u1ea1m", "search.result.more.one": "1 t\u1eeb kh\u00e1c trong trang", "search.result.more.other": "# t\u1eeb kh\u00e1c trong trang", "search.result.none": "Kh\u00f4ng t\u00ecm th\u1ea5y t\u00e0i li\u1ec7u li\u00ean quan", "search.result.one": "1 t\u00e0i li\u1ec7u li\u00ean quan", "search.result.other": "# t\u00e0i li\u1ec7u li\u00ean quan", "search.result.placeholder": "Nh\u1eadp \u0111\u1ec3 b\u1eaft \u0111\u1ea7u t\u00ecm ki\u1ebfm", "search.result.term.missing": "Kh\u00f4ng", "select.version": "Ch\u1ecdn phi\u00ean b\u1ea3n"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../../javascripts/setup-detect.js"></script>
+      
+        <script src="../../../javascripts/nav-strike.js"></script>
+      
+    
+  </body>
+</html>

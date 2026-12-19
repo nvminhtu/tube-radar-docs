@@ -1,0 +1,4147 @@
+
+<!doctype html>
+<html lang="vi" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Tìm ngách YouTube đáng làm, soi kênh và video đang thắng, rồi làm video cho ý tưởng đã chọn">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../images/tube-radar-favicon-32.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Phase 28.5 · Brief + Spec + Plan — đầu ra cuối của Project - Tube Radar</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Figtree:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Figtree";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#phase-285-brief-spec-plan-au-ra-cuoi-cua-project" class="md-skip">
+          Bỏ qua
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Đầu trang">
+    <a href="../.." title="Tube Radar" class="md-header__button md-logo" aria-label="Tube Radar" data-md-component="logo">
+      
+  <img src="../../images/tube-radar-logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Tube Radar
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Phase 28.5 · Brief + Spec + Plan — đầu ra cuối của Project
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Chế độ tối"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Chế độ tối" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Chế độ sáng"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Chế độ sáng" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Tìm kiếm" placeholder="Tìm kiếm" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Tìm kiếm">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Xoá" aria-label="Xoá" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Tổng quan
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../so-do-can-ai/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Sơ đồ: bước nào cần AI
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  PLAN
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Thanh điều hướng" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Tube Radar" class="md-nav__button md-logo" aria-label="Tube Radar" data-md-component="logo">
+      
+  <img src="../../images/tube-radar-logo.png" alt="logo">
+
+    </a>
+    Tube Radar
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tổng quan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../so-do-can-ai/" class="md-nav__link nr-nav--doc">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sơ đồ: bước nào cần AI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PLAN
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PLAN
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../plan/" class="md-nav__link nr-nav--doc">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bảng tiến độ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../quy-trinh-build/" class="md-nav__link nr-nav--doc">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quy trình build
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../setup/" class="md-nav__link nr-nav--doc">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setup máy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-07-audit-kenh-youtube/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7 · Audit kênh YouTube
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-08-youtube-theo-nuoc/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8 · YouTube theo quốc gia + Kênh trend
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-09-youtube-hoc-tu-tool/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9 · Học từ tool YouTube: ý tưởng, đối thủ, gom số
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-10-keyword-engine/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 · Keyword Intelligence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-10-nghien-cuu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10.1 · Nghiên cứu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-11-san-kenh-nho/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 · Săn kênh nhỏ view nổ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-12-san-sach/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 · Săn sách cầu > cung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-13-bat-dau-build/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 · Nút Bắt đầu build
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-15-theo-doi-ngach/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 · Theo dõi ngách + giai đoạn video
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-16-trang-project/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16 · Trang Project dễ xài
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-17-trend-keyword-so-kenh/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17 · Google Trends, keyword dễ hiểu, so 3 kênh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-18-kenh-doi-thu/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    18 · Kênh đối thủ liên quan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-20-so-sanh-doi-thu/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    20 · So sánh đối thủ app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-21-keyword-dang-tim/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    21 · Keyword đang được tìm + Google Trends
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-24-san-app-cau-cung/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    24 · Săn app cầu > cung + gom nhóm App
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-26-san-app-diem-yeu/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 · Săn app tìm ra điểm yếu đối thủ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-27-review-mining/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    27 · Review Mining: đào review chê ra cơ hội
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-29-youtube-trend-tach-tab/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    29 · 2 tab · lọc nước + kỳ · Tra lại
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-30-audit-app/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    30 · Audit 1 app: chấm ASO app đã có, sửa gì trước
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-31-trending-apps/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    31 · Trending Apps: bảng xếp hạng theo nước, thiết bị, nhóm app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-33-so-doi-thu-theo-loi-che/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    33 · So đối thủ theo lời chê: ai tốt, ai hỏng, chỗ trống
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-34-gom-review-theo-nghia/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    34 · Đào review: gom theo nghĩa + chấm nỗi đau đúng hơn
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-35-xin-tinh-nang/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    35 · Xin tính năng: người dùng muốn có gì, app nào còn thiếu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-36-reddit-tu-lay/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    36 · Reddit tự lấy: bỏ bước Cmd+S, đọc qua kho Arctic Shift
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-39-san-app-theo-app/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    39 · Săn app theo app: ra 1 app đáng bắt chước
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-41-aso-my-app/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    41 · ASO Audit: đọc đủ trang store, bộ luật ASO, ✦ AI soát
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-42-lich-su-chung/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    42 · Lịch sử chung: lưu + mở lại Trending, Săn app, Soi app, ASO Audit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-43-aso-sua-bang-ai/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    43 · ASO Audit: sửa ASO bằng AI, xem bản sửa trên trang
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-45-aso-ai-3-duong/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    45 · ASO Audit: Copy cho Claude Code, Ask AI, tự đổ về trang
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-46-demand-keywords/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    46 · Người ta đang tìm app gì: nước, thời gian, bộ lọc
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-47-bao-cao-build/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    47 · Project thành bàn làm việc: 1 nút ✦ ra Báo cáo build
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-48-projects-redesign/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    48 · Danh sách thẻ + Overview tóm tắt + 8 tab
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-49-aso-audit-app-profile/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    49 · ASO Audit: hồ sơ app, lời người dùng, việc nên sửa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-50-o-go-tu-goi-y/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    50 · Ô gõ keyword tự gợi ý: App Store, Google Play, Google, YouTube
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-51-project-ngu-canh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    51 · Đang làm cho project nào + biến 1 app thành Project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-52-trending-nang-cap/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    52 · Trending Apps: hạng theo ngày, app leo bất thường, ngăn xem nhanh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-53-khoi-ho-so-app/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    53 · Khối hồ sơ app dùng chung cho trang 1 app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-54-soi-app-tien/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    54 · Soi app: tiền mỗi tháng + nên làm theo không
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-55-app-ra-tien/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    55 · App đang ra tiền thật (TrustMRR) cho bài report
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-56-money-apps-tab/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    56 · Tab Money Apps trong Trending Apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-57-project-workspace/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    57 · Menu 5 chặng + Overview ra quyết định + Build Report 9 phần
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-60-chu-de-va-khung-chat-ai/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    60 · Sửa chữ đè + khung chat AI dễ dùng hơn
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-63-cong-release/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    63 · Cổng release: build Win + Mac không để lỗi tới tay user
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-65-long-tail-kenh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    65 · Long-tail + kênh: long-tail có người tìm, kênh đúng chủ đề, nên làm video gì
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-66-vuot-troi-format/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    66 · Video vượt trội + Format: lưới thumbnail × kênh, gom theo dạng tiêu đề
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-68-nhom-video/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    68 · Nhóm Nghiên cứu video: Video vượt trội · Soi 1 video · So video
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-71-research-workspace/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    71 · Research Workspace: kết quả 4 tầng cho cả 10 việc YouTube
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-72-niche-explorer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    72 · Niche Explorer: keyword HOT, 5 kênh đứng top, kênh đang thắng, video nên làm
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-73-ai-agents-youtube/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    73 · AI Agents YouTube: skill + MCP đủ 10 việc + chat ↔ giao diện
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-74-kenh-tu-so-0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    74 · Kênh từ số 0: người xem + sản phẩm → kế hoạch kênh + 3 video đầu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-77-ban-do-the-gioi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    77 · Bản đồ thế giới: niche nào đang nóng ở nước nào
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-78-refactor-ui/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    78 · Refactor UI lớn: kết quả lên đầu, khối gập được, logo kênh, gợi ý trên số
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-79-clone-template/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    79 · Clone template: biến video nổ thành khuôn làm lại
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-81-khuon-do-that/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    81 · Khuôn đo thật: nỗi đau thành thanh, cơ hội video có số
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-82-gon-kieu-studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    82 · Tube Radar gọn kiểu YouTube Studio: bớt chữ, gom lịch sử, ảnh share
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-84-kenh-cua-toi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    84 · Kênh của tôi: Overview + Audit kênh + Kịch bản video
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-85-luat-cua-toi-ngach-nho/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    85 · Luật của tôi: kiểu dò, ngách nhỏ, comment đau, AI xem lại
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-87-lich-su-chung/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    87 · Lịch sử chung: 1 chỗ xem lại mọi việc research
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-88-khuon-ra-video/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    88 · Từ khuôn ra kịch bản ra video: chạy kênh thử
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-89-doc-vi-kenh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    89 · Đọc vị kênh: kênh làm gì, trông kiểu gì, dựng bằng gì, kịch bản mẫu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-90-dashboard-thi-truong/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    90 · Dashboard thị trường: số YouTube theo nước
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-91-doc-vi-ra-video/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    91 · Đọc vị kênh ra video: thể loại · mẫu · dựng bằng gì · làm luôn
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-93-custom-research/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    93 · Custom research: bảng RULE người dùng tự đặt
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-95-clone-nen-lam-gi/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    95 · Clone khuôn ra trang Nên làm gì
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-96-storyboard-xem-truoc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    96 · Storyboard từng cảnh + xem trước khung cảnh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-99-gom-co-hoi-bao-cao/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    99 · Gom cơ hội + Báo cáo: research xong thì biết làm gì
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../102-hoat-hinh-phang/" class="md-nav__link nr-nav--doc">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    102 · Video hoạt hình phẳng + giọng Chatterbox
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-103-kenh-nhanh-bang-chat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    103 · Kênh nhanh bằng chat: chat + nút to, 5 bước tới kế hoạch kênh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-104-gom-4-viec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    104 · Gom 4 việc để bán gói PRO $9 / tháng
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-105-video-studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    105 · Video Studio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-106-lam-video-cuoi-storyboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    106 · Làm video ở cuối storyboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-108-voice-studio/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    108 · Voice Studio: kịch bản → giọng đọc
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-113-trending-theo-ngay/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    113 · Trending theo ngày tự chọn: hồi đó người ta tìm gì
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-114-chu-to-bot-chu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    114 · Chữ to, rõ, bớt chữ khắp app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-115-studio-video-moi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    115 · Studio: làm video từ đầu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-116-giong-kenh/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    116 · Giọng kênh: DNA kênh giữ luôn chất giọng đọc
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-120-don-gian-nut-to/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    120 · Đơn giản cả app: nút to, ít chữ, 1 đường đi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-121-short-hay-dai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    121 · Short hay dài: đọc vị kênh chuyên Short, Short mạnh / yếu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-122-channel-dna-v2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    122 · Channel DNA v2: trang kênh 8 tab, Khởi tạo kênh, DNA 10 phần có version
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-124-short-dai-truoc-khi-san/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    124 · Chọn Video dài / Short trước khi săn
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-125-video-nen-lam-dang-video/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    125 · Video nên làm tiếp: Short hay dài + gợi ý theo kiểu keyword
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-126-khac-mau-khac-kenh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    126 · Studio: Khác mẫu · Khác kênh · Không slop
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-127-goi-dang-short-nhanh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    127 · Gói đăng YouTube + Short nhanh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-128-bang-lam-video/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    128 · Bảng làm video: 1 kênh, mỗi video đi qua 6 chặng
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-131-keyword-video-top/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    131 · Long-tail: mỗi keyword kèm 10 video đang top
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-132-keyword-clone-kenh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    132 · Video top theo keyword → Clone vào Kênh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-139-mo-xe-kenh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    139 · Mổ xẻ kênh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-142-video-cua-toi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    142 · Video của tôi + Chuẩn bị đăng
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-144-kenh-1-nut/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    144 · Trang Kênh: mỗi màn 1 nút chính
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-145-tien-kenh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    145 · Tiền của kênh trong Trend + Săn kênh nhỏ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-146-dien-khuon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    146 · Điền khuôn (không AI)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-147-quan-ly-kenh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    147 · Trang Kênh quản lý kênh YouTube
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-162-tim-ngach-theo-kieu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    162 · Khám phá ngách theo kiểu video mình làm được
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-163-phan-loai-video/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    163 · Phân loại video theo kiểu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-165-toi-uu-kenh-cua-minh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    165 · Tối ưu kênh của mình: số riêng, chấm video, sửa từ app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-167-bo-loc-thuong-hieu/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    167 · Bộ lọc kết quả: ẩn thương hiệu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-plan2-169-nhip-truyen/" class="md-nav__link nr-nav--done">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    169 · Studio: nhịp truyện trong thẻ Soát
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#hanh-trinh-ho-so-la-buoc-cuoi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hành trình — hồ sơ là bước cuối
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ho-so-co-gi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hồ sơ có gì
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Hồ sơ có gì">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#phan-a-brief-vi-sao-lam" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phần A · Brief — vì sao làm
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phan-b-spec-lam-gi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phần B · Spec — làm gì
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phan-c-plan-lam-the-nao-theo-thu-tu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phần C · Plan — làm thế nào, theo thứ tự
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hoi-lai-ai-toi-khi-chot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hỏi lại AI tới khi chốt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hien-o-au" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hiện ở đâu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#xuat-ho-so" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Xuất hồ sơ
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#goi-build-ung-khuon-app-spec-ua-agent-la-code-uoc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gói Build — đúng khuôn app-spec, đưa agent là code được
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ong-bo-sau-khi-chot-keo-ban-moi-sua-tiep-khong-e-nhau" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Đồng bộ sau khi chốt — kéo bản mới, sửa tiếp, không đè nhau
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Đồng bộ sau khi chốt — kéo bản mới, sửa tiếp, không đè nhau">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ai-giu-file-nao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ai giữ file nào
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dau-tren-tung-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dấu trên từng file
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uong-1-mcp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Đường 1 · MCP
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uong-2-lenh-pull" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Đường 2 · Lệnh pull
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#so-oi-sau-khi-chot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Số đổi sau khi chốt
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tien-o-nguoc-ve-nr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tiến độ ngược về NR
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tren-landing-demo-khach-nhin-la-hieu-khuc-cuoi-co-brief" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trên landing + demo — khách nhìn là hiểu khúc cuối có brief
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#buoc-0-o-truoc-khi-xay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bước 0 — đo trước khi xây
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="phase-285-brief-spec-plan-au-ra-cuoi-cua-project">Phase 28.5 · Brief + Spec + Plan — đầu ra cuối của Project<a class="headerlink" href="#phase-285-brief-spec-plan-au-ra-cuoi-cua-project" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p>Chọn niche không dừng ở bảng điểm. Khúc cuối của mỗi project là <strong>một hồ sơ đem đi build được</strong>: <strong>Brief</strong> (vì sao
+làm) · <strong>Spec</strong> (làm gì) · <strong>Plan</strong> (làm thế nào, theo thứ tự) — có sẵn <strong>báo cáo sức khoẻ niche + sức khoẻ project</strong>
+bên trong, mọi câu có mã nguồn. Người dùng <strong>hỏi lại AI</strong> để sửa tới khi bấm <strong>Chốt</strong>.</p>
+</blockquote>
+<p><span class="chip chip--todo">Backlog · làm sau · 2026-10-27</span></p>
+<div class="box box--goal">
+<p><strong>Hiện có — rời rạc, chưa thành đầu ra.</strong></p>
+<ul>
+<li><a href="../phase-15-export/">Phase 15</a>: gói cho LLM có khung brief tính năng (khách · vấn đề · MVP · giá thử) — chỉ là file xuất
+  để dán sang AI khác, không viết trong app, không sửa vòng, không chốt</li>
+<li><a href="../phase-16-decision-board/">Phase 16</a> bàn quyết định ra BUILD / TEST THÊM / BỎ · <a href="../phase-20-niche-health/">Phase 20</a>
+  sức khoẻ niche · <a href="../phase-22-project-manage/">Phase 22</a> Kết luận + Bước tiếp · <a href="../phase-43-evidence-presell/">Phase 43</a>
+  evidence pack + test bán trước</li>
+<li><a href="../version-12/">Version 12</a> có ứng viên "Niche → Spec / ASO" — <strong>gộp vào đây</strong></li>
+</ul>
+</div>
+<p><strong>Cần xong trước:</strong> <a href="../phase-28-2-mcp-write/">Phase 28.2</a> (<code>brief_pack</code>, <code>health_project_check</code>) ·
+<a href="../phase-28-3-skills/">Phase 28.3</a> (skill <code>project-brief</code>) · <a href="../phase-28-4-ai-magic/">Phase 28.4</a> (icon + Hỏi lại).</p>
+<h2 id="hanh-trinh-ho-so-la-buoc-cuoi">Hành trình — hồ sơ là bước cuối<a class="headerlink" href="#hanh-trinh-ho-so-la-buoc-cuoi" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart LR
+  A[1 · Tìm niche] --&gt; B[2 · Mở rộng]
+  B --&gt; C[3 · Soi đối thủ&lt;br/&gt;lời chê · gap]
+  C --&gt; D[4 · Gom vào Project]
+  D --&gt; E[5 · Chấm&lt;br/&gt;sức khoẻ niche · bàn quyết định]
+  E --&gt; F[6 · Brief + Spec + Plan&lt;br/&gt;hỏi lại AI tới khi Chốt]
+  F --&gt; G[Đem đi build&lt;br/&gt;Claude Code · Codex · đội dev]</code></pre>
+<p>Bước 1–5 mỗi bước có icon AI (<a href="../phase-28-4-ai-magic/">Phase 28.4</a>); bước 6 là <strong>đầu ra</strong> của cả tool.</p>
+<h2 id="ho-so-co-gi">Hồ sơ có gì<a class="headerlink" href="#ho-so-co-gi" title="Permanent link">&para;</a></h2>
+<p><strong>Code điền số + bảng, AI viết lời.</strong> Khung hồ sơ có chỗ trống số (VD <em>rating của app X · Research #25</em>) — app điền lúc
+dựng bản; AI chỉ viết chữ quanh đó. AI viết số không có trong gói → bị gạch + đếm. Mục thiếu dữ kiện → ghi
+"chưa đủ dữ liệu — bổ sung ở …" + link tới chỗ bổ sung, không để AI lấp.</p>
+<h3 id="phan-a-brief-vi-sao-lam">Phần A · Brief — vì sao làm<a class="headerlink" href="#phan-a-brief-vi-sao-lam" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Mục</th>
+<th>Code điền</th>
+<th>AI viết</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Một câu</strong></td>
+<td>—</td>
+<td>"Làm app X cho Y, giải Z"</td>
+<td>cả hồ sơ</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Khách hàng</strong></td>
+<td>loại khách + dẫn chứng</td>
+<td>ai đau nhất, gặp lúc nào</td>
+<td><a href="../phase-19-ai-la-khach/">Phase 19</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Nỗi đau + bằng chứng</strong></td>
+<td>top lời chê, số review, gap kèm 👍 / lượt xem</td>
+<td>xếp nỗi đau theo mức nặng</td>
+<td><a href="../phase-18-competitor-complaints/">Phase 18</a>, 11–13</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Đối thủ</strong></td>
+<td>top app: rating, lượt tải, giá, lần cập nhật cuối</td>
+<td>chỗ yếu từng app</td>
+<td>Phase 1–2, <a href="../phase-41-competitor-profile/">41</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Tiền</strong></td>
+<td>mô hình tiền của niche, giá đối thủ, TrustMRR</td>
+<td>ai đang thu tiền, mình thu đường nào</td>
+<td>Phase 2, 9, <a href="../phase-38-revenue/">38</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Báo cáo sức khoẻ niche</strong></td>
+<td>điểm v2 từng niche / keyword, yếu tố, cờ chặn, độ tin</td>
+<td>giải thích + phản biện</td>
+<td>Phase 20 · <code>health-niche-check</code></td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Báo cáo sức khoẻ project</strong></td>
+<td>bảng kiểm 28.2: đủ / thiếu / mâu thuẫn</td>
+<td>thiếu gì thì quyết định lung lay ra sao</td>
+<td>28.2 · <code>health-project-check</code></td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Quyết định</strong></td>
+<td>BUILD / TEST THÊM / BỎ từ bàn quyết định</td>
+<td>3 lý do · rủi ro lớn nhất · "điều gì làm đổi quyết định"</td>
+<td>Phase 16</td>
+</tr>
+</tbody>
+</table>
+<h3 id="phan-b-spec-lam-gi">Phần B · Spec — làm gì<a class="headerlink" href="#phan-b-spec-lam-gi" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Mục</th>
+<th>Code điền</th>
+<th>AI viết</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9</td>
+<td><strong>MVP 3–5 tính năng</strong></td>
+<td>—</td>
+<td>mỗi tính năng trỏ về 1 nỗi đau / gap có mã</td>
+<td>Phase 18, 11–13, 4</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Không làm ở bản đầu</strong></td>
+<td>—</td>
+<td>danh sách cắt + lý do</td>
+<td>—</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>Khác đối thủ</strong></td>
+<td>bảng Feature Gap (Có / Không)</td>
+<td>1 câu khác biệt</td>
+<td><a href="../phase-4-feature-gap/">Phase 4</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>Màn hình + luồng chính</strong></td>
+<td>—</td>
+<td>danh sách màn hình, luồng của 1 người dùng mới</td>
+<td>—</td>
+</tr>
+<tr>
+<td>13</td>
+<td><strong>ASO</strong></td>
+<td>keyword trong project + điểm + độ khó</td>
+<td>title · subtitle · keyword field nháp</td>
+<td>Phase 1–2, 16</td>
+</tr>
+<tr>
+<td>14</td>
+<td><strong>Giá thử</strong></td>
+<td>giá đối thủ</td>
+<td>mức giá + lý do</td>
+<td>Phase 2, 9</td>
+</tr>
+<tr>
+<td>15</td>
+<td><strong>Nền tảng đầu tiên</strong></td>
+<td>niche mạnh ở đâu (Play · App Store)</td>
+<td>chọn nền tảng + lý do</td>
+<td>Phase 1–2</td>
+</tr>
+</tbody>
+</table>
+<h3 id="phan-c-plan-lam-the-nao-theo-thu-tu">Phần C · Plan — làm thế nào, theo thứ tự<a class="headerlink" href="#phan-c-plan-lam-the-nao-theo-thu-tu" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Mục</th>
+<th>Code điền</th>
+<th>AI viết</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16</td>
+<td><strong>Test bán trước</strong></td>
+<td>ngưỡng đạt anh đặt</td>
+<td>nháp landing + 2 bài đăng (<code>presale-draft</code>)</td>
+<td>Phase 43</td>
+</tr>
+<tr>
+<td>17</td>
+<td><strong>Các mốc</strong></td>
+<td>—</td>
+<td>kiểm nhu cầu → MVP → ra mắt, mỗi mốc có "xong khi"; thời gian ghi "ước"</td>
+<td>—</td>
+</tr>
+<tr>
+<td>18</td>
+<td><strong>Theo dõi</strong></td>
+<td>niche / đối thủ nên theo dõi 7 · 30 · 90 ngày</td>
+<td>lý do</td>
+<td>Phase 9, <a href="../phase-42-tracking/">42</a></td>
+</tr>
+<tr>
+<td>19</td>
+<td><strong>Câu hỏi còn mở</strong></td>
+<td>mục thiếu từ sức khoẻ project</td>
+<td>cần đo gì, ở chỗ nào trong tool</td>
+<td>28.2</td>
+</tr>
+</tbody>
+</table>
+<h2 id="hoi-lai-ai-toi-khi-chot">Hỏi lại AI tới khi chốt<a class="headerlink" href="#hoi-lai-ai-toi-khi-chot" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TB
+  V1[Bản 1&lt;br/&gt;AI viết từ brief_pack] --&gt; R{Người đọc}
+  R --&gt;|Hỏi lại cả bản&lt;br/&gt;'chỉ làm iOS, MVP còn 3 tính năng'| N[Bản mới&lt;br/&gt;+ xem khác gì]
+  R --&gt;|Viết lại 1 mục&lt;br/&gt;icon đũa phép ở mục| N
+  R --&gt;|Sửa tay| N
+  R --&gt;|Khoá mục đã đúng| L[Mục khoá&lt;br/&gt;AI không được đổi]
+  L --&gt; R
+  N --&gt; K[Kiểm: mã · trích · số · mục khoá giữ nguyên]
+  K --&gt; R
+  R --&gt;|Chốt| F[Bản chốt&lt;br/&gt;ngày + chụp số lúc chốt]
+  F --&gt;|số đổi sau này| A[Báo 'số đổi từ lúc chốt'&lt;br/&gt;Mở lại = bản nháp mới]</code></pre>
+<ul>
+<li><strong>Bản:</strong> mỗi lần AI viết / người sửa = 1 bản: số bản · ai làm (AI nào + model, hay người) · ngày · câu yêu cầu. Xem 2
+  bản cạnh nhau, chỗ đổi tô màu. Quay về bản cũ = tạo bản mới giống bản cũ, không xoá lịch sử</li>
+<li><strong>Hỏi lại cả bản:</strong> ô gõ dưới hồ sơ → AI nhận bản hiện tại + câu yêu cầu + cùng gói → bản mới</li>
+<li><strong>Viết lại 1 mục:</strong> icon đũa phép ở đầu mỗi mục; chỉ mục đó đổi</li>
+<li><strong>Khoá mục:</strong> 🔒 ở mục → lần hỏi lại sau AI không được đổi; code so chữ, AI đổi → bỏ phần đó + báo</li>
+<li><strong>Chốt:</strong> nút <strong>Chốt bản này</strong> → trạng thái <strong>Đã chốt</strong> · ngày · chụp số lúc chốt (như chụp số lúc gom
+  <a href="../phase-21-collect/">Phase 21</a>). Hỏi trước khi ghi mốc đầu của Plan vào Bước tiếp của project. Đã chốt muốn sửa →
+  <strong>Mở lại</strong> = bản nháp mới, bản chốt giữ nguyên</li>
+<li><strong>Số đổi sau khi chốt:</strong> theo dõi định kỳ thấy đổi (đối thủ mới, rating, giá) → banner "3 số đổi từ lúc chốt" + nút
+  <strong>Cập nhật hồ sơ</strong> (AI chỉ viết lại mục dính số đổi)</li>
+<li><strong>Hỏi qua khung chat / AI bên ngoài:</strong> khung chat ở tab Brief → ngữ cảnh "Brief bản 3 · Project #7"; Claude Code bên
+  ngoài dùng <code>get_brief</code> + <code>propose_brief_revision</code> (<a href="../phase-28-2-mcp-write/">Phase 28.2</a>) → vào thành bản nháp chờ Dùng</li>
+</ul>
+<h2 id="hien-o-au">Hiện ở đâu<a class="headerlink" href="#hien-o-au" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Tab mới Brief &amp; Plan</strong> trong trang Project (cuối dãy tab). Chưa có bản → thẻ sức khoẻ project (đủ / thiếu N mục) +
+  icon đũa phép "Viết Brief + Spec + Plan"</li>
+<li><strong>Tổng quan project:</strong> dòng trạng thái hồ sơ — Chưa viết · Nháp bản 3 · Đã chốt 2026-11-02</li>
+<li><strong>Danh sách Project:</strong> thẻ "Hồ sơ đã chốt" để lọc</li>
+<li><strong>Thanh "Bạn đang ở bước nào":</strong> thêm bước cuối Brief + Spec</li>
+<li><strong>Hộp Xuất:</strong> thêm Brief; nút "Gửi thẳng cho AI" mở tab này. Gói cho LLM Phase 15 giữ nguyên cho ai muốn tự dán</li>
+<li><strong>Không nối AI:</strong> tab vẫn hiện sức khoẻ project + khung 19 mục với phần số do code điền; phần lời ghi "Nối AI để viết"
+  — người dùng tự viết tay vẫn chốt được</li>
+</ul>
+<h2 id="xuat-ho-so">Xuất hồ sơ<a class="headerlink" href="#xuat-ho-so" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong><code>.md</code></strong> 1 file 3 phần, giữ mã nguồn + bảng nguồn cuối file (link store, Reddit, GitHub, ngày)</li>
+<li><strong><code>.json</code></strong> theo schema — thêm vào <a href="../../export-schema/">Định dạng file xuất</a></li>
+<li><strong>Gói Build <code>.zip</code></strong> cho AI code — xem mục dưới. Copy hoặc lưu vào thư mục AI (<code>briefs/&lt;project&gt;/</code>)</li>
+<li>PDF / link chia sẻ: để <a href="../version-12/">Version 12</a> (Báo cáo chia sẻ)</li>
+</ul>
+<h2 id="goi-build-ung-khuon-app-spec-ua-agent-la-code-uoc">Gói Build — đúng khuôn <code>app-spec</code>, đưa agent là code được<a class="headerlink" href="#goi-build-ung-khuon-app-spec-ua-agent-la-code-uoc" title="Permanent link">&para;</a></h2>
+<p>Bản chốt xuất thêm <strong>1 file .zip</strong> theo đúng khuôn của dây chuyền <code>app-spec</code> (repo app-AI-skills): chép vào thư mục app,
+chạy <code>/app-spec</code> để duyệt rồi đi tiếp <code>/app-design</code> → dựng project. Không có repo đó thì dán cả gói cho Claude Code /
+Codex. Chỉ bật khi bàn quyết định có <strong>đúng 1 BUILD</strong> và hồ sơ đã <strong>Chốt</strong>.</p>
+<ul>
+<li><strong><code>brief.md</code></strong> — khuôn <code>context-ai/brief.md</code>: <code># Tên — 1 câu</code> · Làm gì · Cho ai / lúc nào · Khác đối thủ · Thu tiền ·
+  Nền tảng · MVP · Research · <code>## Prompt — màn hình chính</code>. Lấy từ mục 1–5, 11, 14, 15 + 1 prompt mockup tiếng Anh</li>
+<li><strong><code>spec.md</code></strong> — khuôn <code>templates/spec.md</code>: <code>Approved: no</code> · <code>## App</code> · <code>## MVP</code> · <code>## Màn hình</code> · <code>## Dữ liệu</code> ·
+  <code>## Quyền</code> · <code>## Ngoài phạm vi v1</code>. Lấy từ mục 9, 10, 12, 15; Dữ liệu và Quyền AI viết thêm lúc dựng gói</li>
+<li><strong><code>plan-mvp.md</code></strong> — khuôn <code>plan/active/plan-mvp.md</code>: frontmatter + P1 màn tĩnh · P2 data/logic · P3 nối · P4 visual,
+  mỗi phase có <strong>Xong khi</strong>. Lấy từ mục 17, mỗi việc trỏ về 1 dòng MVP</li>
+<li><strong><code>evidence.md</code></strong> — gói Phase 15 phạm vi Project + bản chốt bàn quyết định. Mọi mã <code>[C] [P] [G] [S] [K] [T]</code> dùng ở 3
+  file trên tra được ở đây</li>
+<li><strong><code>README.md</code></strong> — chép file nào vào đâu, lệnh chạy tiếp</li>
+</ul>
+<p><strong>Khác <code>.md</code> hồ sơ ở chỗ nào:</strong> MVP thành <strong>lát cắt chạy được một mình</strong> (màn hình + logic + dữ liệu + test), dòng
+<code>- [ ]</code> để bước build tick; stack chọn theo nền tảng (Mac → <code>macos</code>, điện thoại → <code>flutter</code>, SaaS → <code>web</code>); bundle id để
+trống kèm gợi ý.</p>
+<p><strong>Code kiểm trước khi dựng</strong> (sai báo đúng chỗ, không xuất):</p>
+<ul>
+<li>MVP 4–7 lát cắt, mỗi lát dẫn ≥ 1 mã <code>P</code> hoặc <code>G</code> có thật</li>
+<li>Mô hình tiền khác Free → bắt buộc lát Paywall + màn Paywall; có đăng nhập → bắt buộc lát xoá tài khoản (Apple 5.1.1(v))</li>
+<li>Mỗi quyền có lý do + lúc xin; mỗi màn có Free / Pro; ngoài phạm vi ≥ 3 dòng</li>
+<li>Tên tạm không là tên loại app bão hoà, không chứa Apple / Mac / iPhone / iPad / iOS (Apple 4.3, 5.2.5)</li>
+<li>Luôn <code>Approved: no</code> — CỔNG 2 là của người dùng</li>
+</ul>
+<p><strong>Khuôn:</strong> ShotMatic giữ bản sao khuôn trong <code>web/src/lib/build-pack/templates/</code> (ghim ngày) + test so heading với bản
+gốc, để khuôn bên app-AI-skills đổi thì test đỏ.</p>
+<h2 id="ong-bo-sau-khi-chot-keo-ban-moi-sua-tiep-khong-e-nhau">Đồng bộ sau khi chốt — kéo bản mới, sửa tiếp, không đè nhau<a class="headerlink" href="#ong-bo-sau-khi-chot-keo-ban-moi-sua-tiep-khong-e-nhau" title="Permanent link">&para;</a></h2>
+<p>Gói Build không phải xuất 1 lần rồi thôi. Sau khi chép vào thư mục app, người dùng (hoặc agent) vẫn <strong>kéo bản mới
+nhất</strong> từ ShotMatic và <strong>sửa tiếp</strong> được nhiều vòng. Hai đường: <strong>MCP</strong> (agent tự gọi) và <strong>lệnh pull</strong> (gõ tay /
+script). Không canh thư mục, không ghi thẳng vào thư mục app khi người dùng chưa gọi.</p>
+<h3 id="ai-giu-file-nao">Ai giữ file nào<a class="headerlink" href="#ai-giu-file-nao" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Nguồn sự thật</th>
+<th>Chiều đồng bộ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>brief.md</code> · <code>evidence.md</code></td>
+<td>ShotMatic</td>
+<td>NR → app (pull). Sửa ở app → đề xuất ngược, chờ <strong>Dùng</strong></td>
+</tr>
+<tr>
+<td><code>spec.md</code></td>
+<td>NR <strong>tới khi</strong> <code>Approved: yes</code> · sau đó là app</td>
+<td>Trước CỔNG 2: như brief. Sau CỔNG 2: NR chỉ đọc</td>
+</tr>
+<tr>
+<td><code>plan-mvp.md</code></td>
+<td>App (bước build tick <code>- [ ]</code>)</td>
+<td>NR chỉ đọc để hiện tiến độ — không bao giờ ghi</td>
+</tr>
+</tbody>
+</table>
+<p>Lý do chia: bản đang build mà NR đè <code>plan-mvp.md</code> là mất dòng đã tick. Nên phía nào giữ thì chỉ phía đó ghi; phía kia
+<strong>đề xuất</strong>.</p>
+<h3 id="dau-tren-tung-file">Dấu trên từng file<a class="headerlink" href="#dau-tren-tung-file" title="Permanent link">&para;</a></h3>
+<p>Mỗi file trong gói có frontmatter để hai bên biết đang ở bản nào:</p>
+<div class="highlight"><pre><span></span><code><span class="nt">nr_project</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">7</span>
+<span class="nt">nr_version</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">3</span><span class="w">          </span><span class="c1"># bản hồ sơ trong NR lúc xuất / pull</span>
+<span class="nt">nr_hash</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">9f2c…</span><span class="w">         </span><span class="c1"># hash nội dung lúc ghi — khác = người đã sửa trên đĩa</span>
+<span class="nt">nr_locked</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">brief.mvp</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">spec.screens</span><span class="p p-Indicator">]</span><span class="w">   </span><span class="c1"># mục 🔒, pull không đổi</span>
+</code></pre></div>
+<h3 id="uong-1-mcp">Đường 1 · MCP<a class="headerlink" href="#uong-1-mcp" title="Permanent link">&para;</a></h3>
+<p>Thêm vào <a href="../phase-28-2-mcp-write/">Phase 28.2</a>:</p>
+<ul>
+<li><strong><code>get_build_pack(project)</code></strong> — trả gói bản chốt mới nhất (4 file + <code>nr_version</code>) + danh sách số đổi từ lúc chốt.
+  Chỉ đọc</li>
+<li><strong><code>propose_brief_revision(project, file, content, base_version)</code></strong> — đẩy bản sửa ở thư mục app về NR → vào thành <strong>bản
+  nháp chờ Dùng</strong> (ai làm = agent + model). <code>base_version</code> cũ hơn bản trong NR → vẫn nhận, đánh dấu "sửa từ bản 2",
+  hiện khác gì cạnh nhau. Mục khoá bị đổi → bỏ phần đó + báo</li>
+<li>Chỉ nhận <code>brief.md</code> · <code>evidence.md</code>, và <code>spec.md</code> khi còn <code>Approved: no</code>. File khác → từ chối, nói rõ lý do</li>
+<li>Skill <code>/app-spec</code> gọi <code>get_build_pack</code> lúc mở nếu file có <code>nr_project</code>: báo "NR có bản 4, đĩa đang bản 3"</li>
+</ul>
+<h3 id="uong-2-lenh-pull">Đường 2 · Lệnh pull<a class="headerlink" href="#uong-2-lenh-pull" title="Permanent link">&para;</a></h3>
+<p><code>python3 scripts/brief_pull.py &lt;slug&gt;</code> (repo app-AI-skills) đọc API nội bộ của NR (cùng chỗ MCP đọc):</p>
+<ul>
+<li>File chưa sửa trên đĩa (<code>nr_hash</code> khớp) → ghi bản mới, cập nhật <code>nr_version</code> · <code>nr_hash</code></li>
+<li>File đã sửa → <strong>không ghi đè</strong>: ghi <code>&lt;file&gt;.incoming.md</code> cạnh đó, tách theo từng mục <code>##</code>, in ra mục nào đổi; mục 🔒
+  giữ nguyên. Người dùng (hoặc agent) gộp tay rồi xoá <code>.incoming</code></li>
+<li><code>spec.md</code> đã <code>Approved: yes</code> · <code>plan-mvp.md</code> → bỏ qua, in "app giữ file này"</li>
+<li><code>--push</code> → gửi bản trên đĩa về NR như <code>propose_brief_revision</code></li>
+<li>NR không mở → báo đúng câu "Mở ShotMatic rồi chạy lại", không đoán</li>
+</ul>
+<h3 id="so-oi-sau-khi-chot">Số đổi sau khi chốt<a class="headerlink" href="#so-oi-sau-khi-chot" title="Permanent link">&para;</a></h3>
+<p>Banner "3 số đổi từ lúc chốt" (mục trên) → <strong>Cập nhật hồ sơ</strong> tạo bản mới trong NR. Bản đó chỉ tới thư mục app khi người
+dùng pull / agent gọi <code>get_build_pack</code>. Sau CỔNG 2, số đổi dính <code>spec.md</code> → NR ghi thành <strong>ghi chú</strong> ở project
+("spec đã duyệt, số X đổi — cân nhắc <code>/app-feature</code>"), không sửa spec.</p>
+<h3 id="tien-o-nguoc-ve-nr">Tiến độ ngược về NR<a class="headerlink" href="#tien-o-nguoc-ve-nr" title="Permanent link">&para;</a></h3>
+<p>NR đọc <code>plan-mvp.md</code> khi pull / khi agent gọi MCP (đếm <code>- [x]</code> / tổng theo phase) → tab Brief &amp; Plan hiện "P2 · 7/12
+việc". Chỉ đọc, không có nút sửa plan trong NR.</p>
+<h2 id="tren-landing-demo-khach-nhin-la-hieu-khuc-cuoi-co-brief">Trên landing + demo — khách nhìn là hiểu khúc cuối có brief<a class="headerlink" href="#tren-landing-demo-khach-nhin-la-hieu-khuc-cuoi-co-brief" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Landing (<a href="../phase-46-positioning-landing/">Phase 46</a>):</strong> dải 6 bước như sơ đồ hành trình, bước 6 nổi nhất (nháp:
+  <em>"From niche idea to a build-ready brief + spec"</em> — chữ chốt ở Phase 46). Ảnh chụp tab Brief thật + nút tải 1 hồ sơ mẫu <code>.md</code></li>
+<li><strong>Hồ sơ mẫu là hồ sơ thật</strong> của 1 niche dogfood (<a href="../phase-48-dogfood-content/">Phase 48</a>) — không viết tay cho đẹp, không bịa số</li>
+<li><strong>Demo (<a href="../phase-50-demo-site/">Phase 50</a>):</strong> project mẫu có tab Brief chạy sẵn (bản 1 → bản 3 → Đã chốt) để xem vòng hỏi lại</li>
+</ul>
+<h2 id="buoc-0-o-truoc-khi-xay">Bước 0 — đo trước khi xây<a class="headerlink" href="#buoc-0-o-truoc-khi-xay" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Viết tay khung 19 mục trên 1 project thật bằng <code>/app-demand</code> đang có → anh đánh dấu mục thừa / thiếu → <strong>chốt khung trước khi code</strong></li>
+<li>Chạy <code>project-brief</code> trên 3 project thật × Claude Code + Codex: thời gian, token, % câu trích khớp, số bị gạch; anh chấm
+  "đem đi build được không" (được · gần · không)</li>
+<li>1 lần gọi cho cả hồ sơ vs viết theo từng phần A / B / C: cái nào nhanh hơn, ít câu trượt hơn → chọn</li>
+<li>Hỏi lại 3 vòng có khoá 2 mục: mục khoá giữ đúng 3/3?</li>
+</ul>
+<div class="box box--rules">
+<p><strong>Luật</strong></p>
+<ul>
+<li><strong>AI không đưa số</strong>; mọi câu có mã nguồn; mục thiếu ghi thiếu</li>
+<li><strong>AI không tự Chốt</strong>, không đổi Kết luận / trạng thái project. Chốt là người bấm</li>
+<li>Mục khoá không đổi; bản cũ không xoá</li>
+<li>Ngôn ngữ hồ sơ = ngôn ngữ giao diện; lúc xuất chọn được English (cho đội dev)</li>
+</ul>
+</div>
+<div class="box box--star">
+<p><strong>Xong khi</strong></p>
+<ul>
+<li>3 project thật có hồ sơ đủ 19 mục (hoặc ghi "chưa đủ dữ liệu" đúng chỗ), ≥ 95 % câu trích khớp, 0 số do AI đưa</li>
+<li>Hỏi lại 3 vòng trên 1 project: mỗi vòng ra bản mới, xem được khác gì, mục khoá giữ nguyên (test + chạy thật)</li>
+<li>Chốt → chụp số; giả lập số đổi → banner hiện đúng các số đổi</li>
+<li>Xuất <code>.md</code> / <code>.json</code> mở được; <code>.json</code> qua test schema</li>
+<li>Gói Build của 2 project thật chép vào app-AI-skills: <code>python3 scripts/app.py status &lt;slug&gt;</code> nhận bước 3 là <code>CHƯA · N tính
+  năng · chưa Approved: yes</code>, không <code>invalid</code>; 100 % mã trong gói tra được ở <code>evidence.md</code></li>
+<li>Một agent mới (không lịch sử chat) đọc Gói Build và bắt đầu P1, hỏi lại ≤ 2 câu về màn hình / dữ liệu / phạm vi</li>
+<li>Đồng bộ (test + chạy thật trên 1 app đã chép gói): pull khi đĩa chưa sửa → ghi bản mới; đĩa đã sửa → ra <code>.incoming</code>,
+  file gốc nguyên vẹn, mục 🔒 giữ; <code>plan-mvp.md</code> và <code>spec.md</code> đã Approved không bị chạm 3/3 lần;
+  <code>propose_brief_revision</code> → hiện bản nháp chờ Dùng trong NR; tab Brief &amp; Plan hiện đúng số việc đã tick</li>
+<li>Không nối AI → tab vẫn dùng được với phần số + viết tay, chốt được</li>
+<li>Landing + demo có ảnh và hồ sơ mẫu thật (kiểm khi làm Phase 46, 50)</li>
+</ul>
+</div>
+<div class="box box--danger">
+<p><strong>Không làm ở phase này</strong></p>
+<ul>
+<li>PDF / link chia sẻ / team (Version 12, Backlog)</li>
+<li>Build app từ spec ngay trong tool; chạy <code>app.py init</code> hay tạo project thay người dùng</li>
+<li><code>design.md</code>, ảnh mockup, <code>money.md</code> đầy đủ trong Gói Build — để <code>/app-design</code>, <code>/app-mockup</code>, <code>/app-money</code></li>
+<li>AI đoán lượt tải / doanh thu cho app mới</li>
+<li>Canh thư mục app (watch file) / tự ghi vào thư mục app khi người dùng chưa pull; sửa <code>plan-mvp.md</code> từ NR; tự gộp
+  <code>.incoming</code> — để sau nếu pull tay thấy phiền</li>
+<li>Mẫu hồ sơ theo ngành (để sau khi có góp ý)</li>
+<li>Hồ sơ có thuộc gói trả phí không — quyết ở <a href="../phase-31-money-model/">Phase 31</a>; trang này chỉ ghi là ứng viên</li>
+</ul>
+</div>
+<p><a href="../phase-28-4-ai-magic/">← Phase 28.4 · Nút đũa phép</a> · <a href="../phase-28-6-ai-agent/">Phase 28.6 · AI Agent →</a> · <a href="../../app/phase-28-ai-tinh-nang/">Phase 28</a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Trở lại mục lục
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.instant", "navigation.tracking", "navigation.sections", "navigation.top", "navigation.indexes", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0110\u00e3 sao ch\u00e9p", "clipboard.copy": "Sao ch\u00e9p v\u00e0o b\u1ed9 nh\u1edb t\u1ea1m", "search.result.more.one": "1 t\u1eeb kh\u00e1c trong trang", "search.result.more.other": "# t\u1eeb kh\u00e1c trong trang", "search.result.none": "Kh\u00f4ng t\u00ecm th\u1ea5y t\u00e0i li\u1ec7u li\u00ean quan", "search.result.one": "1 t\u00e0i li\u1ec7u li\u00ean quan", "search.result.other": "# t\u00e0i li\u1ec7u li\u00ean quan", "search.result.placeholder": "Nh\u1eadp \u0111\u1ec3 b\u1eaft \u0111\u1ea7u t\u00ecm ki\u1ebfm", "search.result.term.missing": "Kh\u00f4ng", "select.version": "Ch\u1ecdn phi\u00ean b\u1ea3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/setup-detect.js"></script>
+      
+        <script src="../../javascripts/nav-strike.js"></script>
+      
+    
+  </body>
+</html>
